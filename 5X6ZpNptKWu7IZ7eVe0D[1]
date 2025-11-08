@@ -1,0 +1,1840 @@
+<!DOCTYPE html><html  lang="en" data-capo=""><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap" media="print" onload="this.media='all'">
+<style type="text/css"> 
+
+ :root{ --transparent: transparent;
+--primary: #37ca37;
+--secondary: #188bf6;
+--white: #ffffff;
+--gray: #cbd5e0;
+--black: #000000;
+--red: #e93d3d;
+--orange: #f6ad55;
+--yellow: #faf089;
+--green: #9ae6b4;
+--teal: #81e6d9;
+--malibu: #63b3ed;
+--indigo: #757BBD;
+--purple: #d6bcfa;
+--pink: #fbb6ce;
+--cobalt: #155eef;
+--smoke: #f5f5f5;
+--overlay: rgba(0, 0, 0, 0.5);
+--inter: 'Inter';
+--headlinefont: 'Inter';
+--contentfont: 'Inter';
+--text-color: #000000;
+--link-color: #188bf6; } .bg-fixed{bottom:0;top:0;left:0;right:0;position:fixed;overflow:auto;background-color:var(--white)} 
+            
+            .drop-zone-draggable .hl_main_popup{box-shadow:none;padding:20px;margin-top:0;border-color:var(--gray);border-width:10px;border-style:solid;background-color:var(--white);width:720px}
+            
+          
+#hl_main_popup.popup-body{position:absolute!important;left:50%!important;bottom:auto!important;transform:translate(-50%,0)!important;right:auto!important;box-shadow:none;padding:20px;margin-top:0;border-color:var(--gray);border-width:10px;border-style:solid;background-color:var(--white);width:720px}.--mobile #hl_main_popup.popup-body{width:380px!important}@media screen and (min-width:0px) and (max-width:480px){#hl_main_popup.popup-body{width:380px!important}} 
+            
+            .drop-zone-draggable .hl_main_popup-3HNNAVDm4i{box-shadow:none;padding:20px;margin-top:0;border-color:var(--gray);border-width:10px;border-style:solid;background-color:var(--white);width:720px}
+            
+          
+#hl_main_popup-3HNNAVDm4i.popup-body{position:absolute!important;left:50%!important;bottom:auto!important;transform:translate(-50%,0)!important;right:auto!important;box-shadow:none;padding:20px;margin-top:0;border-color:var(--gray);border-width:10px;border-style:solid;background-color:var(--white);width:720px}.--mobile #hl_main_popup-3HNNAVDm4i.popup-body{width:380px!important}@media screen and (min-width:0px) and (max-width:480px){#hl_main_popup-3HNNAVDm4i.popup-body{width:380px!important}}  
+ /* ---- Section styles ----- */ 
+:root{--transparent:transparent;--black:#000000}.hl_page-preview--content .section-UqDbNGodm3{box-shadow:none;padding:0;margin:0;background-color:var(--transparent);backdrop-filter:none;border-color:var(--black);border-width:2px;border-style:solid}@media screen and (min-width:0px) and (max-width:480px){.hl_page-preview--content .section-UqDbNGodm3{padding-top:20px;margin-right:0!important}}.hl_page-preview--content .row-cS6hRPiiiQ{margin:0 auto}@media screen and (min-width:0px) and (max-width:480px){.hl_page-preview--content .row-cS6hRPiiiQ{margin-left:0!important}}.hl_page-preview--content .row-cS6hRPiiiQ{box-shadow:none;padding:0;background-color:var(--transparent);backdrop-filter:none;border-color:var(--black);border-width:2px;border-style:solid;width:100%}@media screen and (min-width:0px) and (max-width:480px){.hl_page-preview--content .row-cS6hRPiiiQ{padding-left:0!important;padding-right:0!important}}.hl_page-preview--content .col-kAijOQWdjN{box-shadow:none;padding:0;background-color:var(--transparent);backdrop-filter:none;width:100%;border-color:var(--black);border-width:2px;border-style:solid;margin:0}@media screen and (min-width:0px) and (max-width:480px){.hl_page-preview--content .col-kAijOQWdjN{padding-right:0!important;margin-left:0!important;margin-right:0!important}}.hl_page-preview--content .custom-code-iN4rMa20s0{margin:0;width:auto;height:auto}@media screen and (min-width:0px) and (max-width:480px){.hl_page-preview--content .custom-code-iN4rMa20s0{margin-left:0;margin-right:0}}#section-UqDbNGodm3>.inner{max-width:100%}#col-kAijOQWdjN>.inner{flex-direction:column;justify-content:center;align-items:inherit;flex-wrap:nowrap}
+
+</style>
+<style>html{scroll-behavior:smooth}.flex{display:flex}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.flex-grow{flex-grow:9999}.align-center{align-items:center}.h-full{height:100%}.max-w-400{max-width:400px}.text-right{text-align:right}.d-grid{display:grid}.px-0{padding-left:0!important;padding-right:0!important}.gap-1{gap:.3rem}.items-end{align-items:flex-end}.relative{position:relative}.gap-2{gap:.625rem}.mt-20{margin-top:20px}.mt-8{margin-top:32px}.ml-3{margin-left:.75rem}.mr-10{margin-right:10px}.mt-4{margin-top:1rem}.mb-4{margin-bottom:1rem}.w-100{width:100%}.h-100{height:100%}.w-50{width:50%}.w-25{width:25%}.mw-100{max-width:100%}.noBorder{border:none!important}.iti__flag{background-image:url(https://stcdn.leadconnectorhq.com/intl-tel-input/17.0.12/img/flags.png)}.pointer{cursor:pointer}@media (-webkit-min-device-pixel-ratio:2),(min-resolution:192dpi){.iti__flag{background-image:url(https://stcdn.leadconnectorhq.com/intl-tel-input/17.0.12/img/flags@2x.png)}}.iti__country{display:flex;justify-content:space-between}@media (min-width:768px){.hl_wrapper.nav-shrink .hl_wrapper--inner.page-creator,body{padding-top:0}.hl_page-creator--menu{left:0;top:0;z-index:10}.hl_wrapper{padding-left:0}}@media (min-width:1200px){.hl_wrapper.nav-shrink{padding-left:0!important}}html body .hl_wrapper{height:100vh;overflow:hidden}body{margin:0;-webkit-font-smoothing:antialiased}img{border-style:none;vertical-align:middle}.bg-fixed{z-index:-1}.progress-outer{background-color:#f5f5f5;border-radius:inherit;box-shadow:inset 0 1px 2px rgba(0,0,0,.1);font-size:14px;height:35px;line-height:36px;overflow:hidden;padding-bottom:0;padding-top:0;width:100%}.progress-inner{box-shadow:inset 0 -1px 0 rgba(0,0,0,.15);color:#fff;float:left;font-size:14px;height:100%;padding-left:10px;padding-right:10px;transition:width .6s ease;width:0}.progress0{width:0}.progress10{width:10%}.progress20{width:20%}.progress30{width:30%}.progress40{width:40%}.progress50{width:50%}.progress60{width:60%}.progress70{width:70%}.progress80{width:80%}.progress90{width:90%}.progress100{width:100%}.progressbarOffsetWhite{background:#f5f5f5}.progressbarOffsetTransparentWhite{background-color:hsla(0,0%,100%,.5)}.progressbarOffsetBlack{background:#333}.progressbarOffsetTransparentBlack{background-color:hsla(0,0%,49%,.5)}.text-white{color:#fff}.text-bold{font-weight:700}.text-italic{font-style:italic}.text-bold-italic{font-style:italic;font-weight:700}.progressbarSmall{font-size:14px;height:35px;line-height:36px}.progressbarMedium{font-size:19px;height:45px;line-height:45px}.progressbarLarge{font-size:21px;height:65px;line-height:65px}.recaptcha-container{margin-bottom:1em}.recaptcha-container p{color:red;margin-top:1em}.button-recaptcha-container div:first-child{height:auto!important;width:100%!important}.card-el-error-msg{align-items:center;color:#e25950;display:flex;font-size:13px;justify-content:flex-start;padding:10px 0;text-align:center}.card-el-error-msg svg{color:#f87171;margin-right:2px}.hl-faq-child-heading{border:none;cursor:pointer;justify-content:space-between;outline:none;padding:15px;width:100%}.hl-faq-child-head,.hl-faq-child-heading{align-items:center;display:flex}.v-enter-active,.v-leave-active{transition:opacity .2s ease-out}.v-enter-from,.v-leave-to{opacity:0}.faq-separated-child{margin-bottom:10px}.hl-faq-child-panel img{border-radius:15px;cursor:pointer}.hl-faq-child-heading-icon.left{margin-right:1em}.expand-collapse-all-button{background-color:transparent;border:1px solid #d1d5db;border-radius:15px;color:#3b82f6;cursor:pointer;font-size:12px;font-weight:400;line-height:16px;margin:1em 0;padding:5px 15px}.hl-faq-child-panel{transition:padding .2s ease}.v-spinner .v-moon1{position:relative}.v-spinner .v-moon1,.v-spinner .v-moon2{animation:v-moonStretchDelay .6s linear 0s infinite;animation-fill-mode:forwards}.v-spinner .v-moon2{opacity:.8;position:absolute}.v-spinner .v-moon3{opacity:.1}@keyframes v-moonStretchDelay{to{transform:rotate(1turn)}}.generic-error-message{color:red;font-weight:500;margin-top:.5rem;text-align:center}#faq-overlay{background:var(--overlay);height:100vh;opacity:.8;width:100vw}#faq-overlay,#faq-popup{position:fixed;z-index:1000}#faq-popup{background:#fff;height:auto;left:50%;margin-left:-250px;margin-top:-250px;top:50%;width:500px}#popupclose{cursor:pointer;float:right;padding:10px}.popupcontent{height:auto!important;width:100%!important}#button{cursor:pointer}.dark{background-color:#000}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.spotlight{background:linear-gradient(45deg,#00dc82,#36e4da 50%,#0047e1);bottom:-30vh;filter:blur(20vh);height:40vh}.z-10{z-index:10}.right-0{right:0}.left-0{left:0}.fixed{position:fixed}.text-black{--tw-text-opacity:1;color:rgba(0,0,0,var(--tw-text-opacity))}.overflow-hidden{overflow:hidden}.min-h-screen{min-height:100vh}.font-sans{font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji}.place-content-center{place-content:center}.grid{display:grid}.z-20{z-index:20}.max-w-520px{max-width:520px}.mb-8{margin-bottom:2rem}.text-8xl{font-size:6rem;line-height:1}.font-medium{font-weight:500}.mb-16{margin-bottom:4rem}.leading-tight{line-height:1.25}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-light{font-weight:300}@media (min-width:640px){.sm-text-10xl{font-size:10rem;line-height:1}.sm-text-4xl{font-size:2.25rem;line-height:2.5rem}.sm-px-0{padding-left:0;padding-right:0}}.full-center{background-position:50%!important;background-repeat:repeat!important;background-size:cover!important}.fill-width{background-size:100% auto!important}.fill-width,.fill-width-height{background-repeat:no-repeat!important}.fill-width-height{background-size:100% 100%!important}.no-repeat{background-repeat:no-repeat!important}.repeat-x{background-repeat:repeat-x!important}.repeat-y{background-repeat:repeat-y!important}.repeat-x-fix-top{background-position:top!important;background-repeat:repeat-x!important}.repeat-x-fix-bottom{background-position:bottom!important;background-repeat:repeat-x!important}#overlay{bottom:0;height:100%;left:0;opacity:0;overflow-y:scroll;position:fixed;right:0;top:0;transition:opacity .3s ease;width:100%;z-index:999;-webkit-overflow-scrolling:touch}#overlay.show{opacity:1}.popup-body{background-color:#fff;height:auto;left:50%;min-height:180px;position:absolute;top:10%;transition:transform .25s ease-in-out}.popup-body,.popup-body.show{transform:translate(-50%)}.closeLPModal{cursor:pointer;position:absolute;right:-10px;top:-10px;z-index:21}.settingsPModal{font-size:18px;left:40%;padding:10px;position:absolute;top:-40px;width:32px}.c-section>.inner{display:flex;flex-direction:column;justify-content:center;margin:auto;z-index:2}.c-row>.inner{display:flex;width:100%}.c-column>.inner{display:flex;flex-direction:column;height:100%;justify-content:inherit;width:100%!important}.c-wrapper{position:relative}.previewer{--vw:100vh/100;height:calc(100vh - 170px);margin:auto;overflow:scroll;overflow-x:hidden;overflow-y:scroll;width:100%}.c-element{position:relative}.c-column{flex:1}.c-column,.c-row{position:relative}p+p{margin-top:auto}.hl_page-creator--row.active{border-color:#188bf6}.flip-list-move{transition:transform .5s}.page-wrapper .sortable-ghost:before{background:#188bf6!important;border-radius:4px;content:"";height:4px;left:50%;position:absolute;top:50%;transform:translate(-50%,-50%);width:100%}.page-wrapper .sortable-ghost{border:none!important;position:relative}.active-drop-area:before{color:grey;content:"";font-size:12px;left:50%;pointer-events:none;position:absolute;top:50%;transform:translate(-50%,-50%)}.active-drop-area{border:1px dashed grey}.active-drop-area.is-empty{min-height:60px}.empty-component{align-items:center;border:1px dashed #d7dde9;display:flex;height:100%;justify-content:center;left:0;position:absolute;top:0;width:100%;z-index:2}.empty-component,.empty-component-min-height{min-height:100px;pointer-events:none}.dividerContainer{width:100%}.items-center{align-items:center}.font-semibold{font-weight:600}.text-2xl{font-size:1.5rem}.text-sm{font-size:.875rem}.w-full{width:100%}.mr-2{margin-right:.5rem}.mt-2{margin-top:.5rem}.justify-between{justify-content:space-between}.text-lg{font-size:1.125rem}.font-base{font-weight:400}.justify-end{justify-content:flex-end}.justify-center{justify-content:center!important}.text-center{text-align:center}.centered{align-items:center;display:flex;height:100%;justify-content:center;width:100%}.mx-auto{margin:0 auto}</style>
+<style>@media only screen and (max-width:767px){.c-row>.inner{flex-direction:column}.desktop-only{display:none}.c-column,.c-row{width:100%!important}.c-column,.c-column>.inner,.c-row>.inner,.c-section,.c-section>.inner{padding-left:0!important;padding-right:0!important}.c-column,.c-column>.inner,.c-row{margin-left:0!important;margin-right:0!important}.c-row{padding-left:10px!important;padding-right:10px!important}}@media only screen and (min-width:768px){.mobile-only{display:none}}.c-button button{outline:none;position:relative}.fa,.fab,.fal,.far,.fas{-webkit-font-smoothing:antialiased;display:inline-block;font-style:normal;font-variant:normal;line-height:1;text-rendering:auto}.c-column{flex:1 1 auto!important}.c-column>.inner.horizontal>div{flex:1}.c-row>.inner{display:flex;width:100%}.c-nested-column .c-row>.inner{width:100%!important}.c-nested-column .inner{border:none!important}.bgCover.bg-fixed:before{background-attachment:fixed!important;background-position:50%!important;background-repeat:repeat!important;background-size:cover!important;-webkit-background-size:cover!important}@supports (-webkit-touch-callout:inherit){.bgCover.bg-fixed:before{background-attachment:scroll!important}}.bgCover100.bg-fixed:before{background-size:100% auto!important;-webkit-background-size:100% auto!important}.bgCover100.bg-fixed:before,.bgNoRepeat.bg-fixed:before{background-repeat:no-repeat!important}.bgRepeatX.bg-fixed:before{background-repeat:repeat-x!important}.bgRepeatY.bg-fixed:before{background-repeat:repeat-y!important}.bgRepeatXTop.bg-fixed:before{background-position:top!important;background-repeat:repeat-x!important}.bgRepeatXBottom.bg-fixed:before{background-position:bottom!important;background-repeat:repeat-x!important}.bgCover{background-attachment:fixed!important;background-position:50%!important;background-repeat:repeat!important;background-size:cover!important;-webkit-background-size:cover!important}@supports (-webkit-touch-callout:inherit){.bgCover{background-attachment:scroll!important}}.bgCover100{background-size:100% auto!important;-webkit-background-size:100% auto!important}.bgCover100,.bgNoRepeat{background-repeat:no-repeat!important}.bgRepeatX{background-repeat:repeat-x!important}.bgRepeatY{background-repeat:repeat-y!important}.bgRepeatXTop{background-position:top!important}.bgRepeatXBottom,.bgRepeatXTop{background-repeat:repeat-x!important}.bgRepeatXBottom{background-position:bottom!important}.cornersTop{border-bottom-left-radius:0!important;border-bottom-right-radius:0!important}.cornersBottom{border-top-left-radius:0!important;border-top-right-radius:0!important}.radius0{border-radius:0}.radius1{border-radius:1px}.radius2{border-radius:2px}.radius3{border-radius:3px}.radius4{border-radius:4px}.radius5{border-radius:5px}.radius10{border-radius:10px}.radius15{border-radius:15px}.radius20{border-radius:20px}.radius25{border-radius:25px}.radius50{border-radius:50px}.radius75{border-radius:75px}.radius100{border-radius:100px}.radius125{border-radius:125px}.radius150{border-radius:150px}.borderTopBottom{border-bottom-color:rgba(0,0,0,.7);border-left:none!important;border-right:none!important;border-top-color:rgba(0,0,0,.7)}.borderTop{border-bottom:none!important;border-top-color:rgba(0,0,0,.7)}.borderBottom,.borderTop{border-left:none!important;border-right:none!important}.borderBottom{border-bottom-color:rgba(0,0,0,.7);border-top:none!important}.borderFull{border-color:rgba(0,0,0,.7)}@keyframes rocking{0%{transform:rotate(0deg)}25%{transform:rotate(0deg)}50%{transform:rotate(2deg)}75%{transform:rotate(-2deg)}to{transform:rotate(0deg)}}.buttonRocking{animation:rocking 2s infinite;animation-timing-function:ease-out;transition:.2s}.buttonPulseGlow{animation:pulseGlow 2s infinite;animation-timing-function:ease-in-out}@keyframes pulseGlow{0%{box-shadow:0 0 0 0 hsla(0,0%,100%,0)}25%{box-shadow:0 0 2.5px 1px hsla(0,0%,100%,.25)}50%{box-shadow:0 0 5px 2px hsla(0,0%,100%,.5)}85%{box-shadow:0 0 5px 5px hsla(0,0%,100%,0)}to{box-shadow:0 0 0 0 hsla(0,0%,100%,0)}}.buttonBounce{animation:bounce 1.5s infinite;animation-timing-function:ease-in;transition:.2s}@keyframes bounce{15%{box-shadow:0 0 0 0 transparent;transform:translateY(0)}35%{box-shadow:0 8px 5px -5px rgba(0,0,0,.25);transform:translateY(-35%)}45%{box-shadow:0 0 0 0 transparent;transform:translateY(0)}55%{box-shadow:0 5px 4px -4px rgba(0,0,0,.25);transform:translateY(-20%)}70%{box-shadow:0 0 0 0 transparent;transform:translateY(0)}80%{box-shadow:0 4px 3px -3px rgba(0,0,0,.25);transform:translateY(-10%)}90%{box-shadow:0 0 0 0 transparent;transform:translateY(0)}95%{box-shadow:0 2px 3px -3px rgba(0,0,0,.25);transform:translateY(-2%)}99%{box-shadow:0 0 0 0 transparent;transform:translateY(0)}to{box-shadow:0 0 0 0 transparent;transform:translateY(0)}}@keyframes elevate{0%{box-shadow:0 0 0 0 transparent;transform:translateY(0)}to{box-shadow:0 8px 5px -5px rgba(0,0,0,.25);transform:translateY(-10px)}}.buttonElevate:hover{animation:elevate .2s forwards}.buttonElevate{box-shadow:0 0 0 0 transparent;transition:.2s}.buttonWobble{transition:.3s}.buttonWobble:hover{animation:wobble .5s 1;animation-timing-function:ease-in-out}@keyframes wobble{0%{transform:skewX(0deg)}25%{transform:skewX(10deg)}50%{transform:skewX(0deg)}75%{transform:skewX(-10deg)}to{transform:skewX(0deg)}}.image-container img{max-width:100%;vertical-align:middle}.sub-text ::-moz-placeholder{color:#000;opacity:1}.sub-text ::placeholder{color:#000;opacity:1}.image-container{height:100%;width:100%}.shadow5inner{box-shadow:inset 0 1px 3px rgba(0,0,0,.05)}.shadow10inner{box-shadow:inset 0 1px 5px rgba(0,0,0,.1)}.shadow20inner{box-shadow:inset 0 1px 5px rgba(0,0,0,.2)}.shadow30inner{box-shadow:inset 0 2px 5px 2px rgba(0,0,0,.3)}.shadow40inner{box-shadow:inset 0 2px 5px 2px rgba(0,0,0,.4)}.shadow5{box-shadow:0 1px 3px rgba(0,0,0,.05)}.shadow10{box-shadow:0 1px 5px rgba(0,0,0,.1)}.shadow20{box-shadow:0 1px 5px rgba(0,0,0,.2)}.shadow30{box-shadow:0 2px 5px 2px rgba(0,0,0,.3)}.shadow40{box-shadow:0 2px 5px 2px rgba(0,0,0,.4)}.sub-heading-button{color:#fff;font-weight:400;line-height:normal;opacity:.8;text-align:center}.wideSection{max-width:1120px}.midWideSection,.wideSection{margin-left:auto!important;margin-right:auto!important}.midWideSection{max-width:960px}.midSection{margin-left:auto!important;margin-right:auto!important;max-width:720px}.c-section>.inner{margin-left:auto;margin-right:auto;max-width:1170px;width:100%}.c-column{padding-left:15px;padding-right:15px}.feature-img-circle img,.img-circle,.img-circle img{border-radius:50%!important}.feature-img-round-corners img,.img-round-corners,.img-round-corners img{border-radius:5px}.feature-image-dark-border img,.image-dark-border{border:3px solid rgba(0,0,0,.7)}.feature-image-white-border img,.image-white-border{border:3px solid #fff}.img-grey,.img-grey img{filter:grayscale(100%);filter:gray;-webkit-transition:all .6s ease}.button-shadow1{box-shadow:0 1px 5px rgba(0,0,0,.2)}.button-shadow2{box-shadow:0 1px 5px rgba(0,0,0,.4)}.button-shadow3{box-shadow:0 1px 5px rgba(0,0,0,.7)}.button-shadow4{box-shadow:0 8px 1px rgba(0,0,0,.1)}.button-shadow5{box-shadow:0 0 25px rgba(0,0,0,.2),0 0 15px rgba(0,0,0,.2),0 0 3px rgba(0,0,0,.4)}.button-shadow6{box-shadow:0 0 25px rgba(0,0,0,.4),0 0 15px hsla(0,0%,100%,.2),0 0 3px hsla(0,0%,100%,.4)}.button-shadow-sharp1{box-shadow:inset 0 1px 0 hsla(0,0%,100%,.2)}.button-shadow-sharp2{box-shadow:inset 0 0 0 1px hsla(0,0%,100%,.2)}.button-shadow-sharp3{box-shadow:inset 0 0 0 2px hsla(0,0%,100%,.2)}.button-shadow-highlight{box-shadow:none}.button-shadow-highlight:hover{box-shadow:inset 0 0 0 0 hsla(0,0%,100%,.22),inset 0 233px 233px 0 hsla(0,0%,100%,.12)}.button-flat-line{background-color:transparent!important;border-width:2px}.button-vp-5{padding-bottom:5px!important;padding-top:5px!important}.button-vp-10{padding-bottom:10px!important;padding-top:10px!important}.button-vp-15{padding-bottom:15px!important;padding-top:15px!important}.button-vp-20{padding-bottom:20px!important;padding-top:20px!important}.button-vp-25{padding-bottom:25px!important;padding-top:25px!important}.button-vp-30{padding-bottom:30px!important;padding-top:30px!important}.button-vp-40{padding-bottom:40px!important;padding-top:40px!important}.button-vp-0{padding-bottom:0!important;padding-top:0!important}.button-hp-5{padding-left:5px!important;padding-right:5px!important}.button-hp-10{padding-left:10px!important;padding-right:10px!important}.button-hp-15{padding-left:15px!important;padding-right:15px!important}.button-hp-20{padding-left:20px!important;padding-right:20px!important}.button-hp-25{padding-left:25px!important;padding-right:25px!important}.button-hp-30{padding-left:30px!important;padding-right:30px!important}.button-hp-40{padding-left:40px!important;padding-right:40px!important}.button-hp-0{padding-left:0!important;padding-right:0!important}.vs__dropdown-toggle{background:#f3f8fb!important;border:none!important;height:43px!important}.row-align-center{margin:0 auto}.row-align-left{margin:0 auto;margin-left:0!important}.row-align-right{margin:0 auto;margin-right:0!important}button,input,optgroup,select,textarea{border-radius:unset;font-family:unset;font-size:unset;line-height:unset;margin:unset;text-transform:unset}body{font-weight:unset!important;line-height:unset!important;-moz-osx-font-smoothing:grayscale;word-wrap:break-word}*,:after,:before{box-sizing:border-box}.main-heading-group>div{display:inline-block}.c-button span.main-heading-group,.c-button span.sub-heading-group{display:block}.time-grid-3{grid-template-columns:repeat(3,100px)}.time-grid-3,.time-grid-4{display:grid;text-align:center}.time-grid-4{grid-template-columns:repeat(4,100px)}@media screen and (max-width:767px){.time-grid-3{grid-template-columns:repeat(3,80px)}.time-grid-4{grid-template-columns:repeat(4,70px)}}.time-grid .timer-box{display:grid;font-size:15px;grid-template-columns:1fr;text-align:center}.timer-box .label{font-weight:300}.c-button button{cursor:pointer}.c-button>a{text-decoration:none}.c-button>a,.c-button>a span{display:inline-block}.nav-menu-wrapper{display:flex;justify-content:space-between}.nav-menu-wrapper.default{flex-direction:row}.nav-menu-wrapper.reverse{flex-direction:row-reverse}.nav-menu-wrapper .branding{align-items:center;display:flex}.nav-menu-wrapper.default .branding{flex-direction:row}.nav-menu-wrapper.reverse .branding{flex-direction:row-reverse}.nav-menu-wrapper.default .branding .logo,.nav-menu-wrapper.reverse .branding .title{margin-right:18px}.nav-menu-wrapper .branding .title{align-items:center;display:flex;min-height:50px;min-width:50px}.nav-menu{align-items:center;display:flex;flex-wrap:wrap;list-style:none;margin:0;padding:0}.nav-menu a{text-decoration:none}.dropdown{display:inline-block;position:relative}.dropdown .dropdown-menu{border:none;box-shadow:0 8px 16px 5px rgba(0,0,0,.1)}.dropdown-menu{background-clip:padding-box;border:1px solid rgba(0,0,0,.15);border-radius:.3125rem;color:#607179;display:none;float:left;font-size:1rem;left:0;list-style:none;margin:.125rem 0 0;min-width:10rem;padding:.5rem 0;position:absolute;text-align:left;top:100%;z-index:1000}.nav-menu .nav-menu-item.dropdown:hover>.dropdown-menu{display:block}.nav-menu .dropdown-menu{display:none;list-style:none;margin:0;padding:0}.nav-menu-mobile{display:none}.nav-menu-mobile i{cursor:pointer;font-size:24px}#nav-menu-popup{background:var(--overlay);bottom:0;display:none;height:100%;left:0;opacity:0;position:fixed;right:0;top:0;transition:opacity .3s ease;width:100%;z-index:100}#nav-menu-popup.show{opacity:1}#nav-menu-popup .nav-menu-body{background-color:#fff;height:100%;left:0;overflow:auto;padding:45px;position:absolute;top:0;width:100%}#nav-menu-popup .nav-menu-body .close-menu{cursor:pointer;position:absolute;right:20px;top:20px;z-index:100}#nav-menu-popup .nav-menu-body .close-menu:before{content:"\f00d"}#nav-menu-popup .nav-menu{align-items:center;display:flex;flex-direction:column;list-style:none;margin:0;padding:0}#nav-menu-popup .nav-menu .nav-menu-item{list-style:none;text-align:left;-webkit-user-select:none;-moz-user-select:none;user-select:none;width:100%}#nav-menu-popup .nav-menu .nav-menu-item .nav-menu-item-content{display:flex;position:relative}#nav-menu-popup .nav-menu-item .nav-menu-item-title{flex-grow:1;margin:0 1rem;max-width:calc(100% - 2rem)}#nav-menu-popup .nav-menu .nav-menu-item .nav-menu-item-content .nav-menu-item-toggle{cursor:pointer;font-size:24px;position:absolute;right:0;top:calc(50% - 12px)}#nav-menu-popup .nav-menu .nav-menu-item .nav-menu-item-content .nav-menu-item-toggle i{font-size:24px;transition:transform .2s ease}#nav-menu-popup .nav-menu .nav-menu-item .nav-menu-item-content .nav-menu-item-toggle i:before{content:"\f107"}#nav-menu-popup .nav-menu .nav-menu-item.active .nav-menu-item-content .nav-menu-item-toggle i{transform:rotate(-180deg)}#nav-menu-popup .nav-menu .nav-menu-item .nav-dropdown-menu{display:none;max-height:0;opacity:0;overflow:auto;padding:0;transition:all .3s ease-in-out;visibility:hidden}#nav-menu-popup .nav-menu .nav-menu-item.active .nav-dropdown-menu{display:block;max-height:600px;opacity:1;visibility:visible}.form-error{border:2px solid var(--red);border-radius:8px;cursor:pointer;font-size:20px;margin-bottom:10px;padding:6px 12px;text-align:center}.form-error,.form-error i{color:var(--red)}.c-bullet-list ul li{line-height:inherit}.c-bullet-list ul li.ql-indent-1{padding-left:4.5em}.c-bullet-list ul li.ql-indent-2{padding-left:7.5em}.c-bullet-list ul li.ql-indent-3{padding-left:10.5em}.c-bullet-list ul li.ql-indent-4{padding-left:13.5em}.c-bullet-list ul li.ql-indent-5{padding-left:16.5em}.c-bullet-list ul li.ql-indent-6{padding-left:19.5em}.c-bullet-list ul li.ql-indent-7{padding-left:22.5em}.c-bullet-list ul li.ql-indent-8{padding-left:25.5em}.c-rich-text .list-disc{list-style-type:disc}.c-rich-text .list-square{list-style-type:square}.c-rich-text .list-none{list-style-type:none}.c-rich-text .list-circle{list-style-type:circle}.c-rich-text .list-decimal{list-style-type:decimal}.c-rich-text .list-upper-alpha{list-style-type:upper-alpha}.c-rich-text .list-lower-alpha{list-style-type:lower-alpha}.c-rich-text .list-upper-roman{list-style-type:upper-roman}.c-rich-text .list-lower-roman{list-style-type:lower-roman}.text-output ul li{padding-left:1.5em}.text-output ul li:before{display:inline-block;font-weight:700;margin-left:-1.5em;margin-right:.3em;text-align:right;white-space:nowrap;width:1.2em}.svg-component svg{max-height:100%;max-width:100%}.border1{border-bottom:3px solid rgba(0,0,0,.2)!important}.border2{border:2px solid rgba(0,0,0,.55)}.border3{border:solid rgba(0,0,0,.15);border-width:1px 1px 2px;padding:5px}.border4{border:solid rgba(0,0,0,.35);border-width:1px 1px 2px;padding:1px!important}.shadow1{box-shadow:0 10px 6px -6px rgba(0,0,0,.15)}.shadow2{box-shadow:0 4px 3px rgba(0,0,0,.15),0 0 2px rgba(0,0,0,.15)}.shadow3{box-shadow:0 10px 6px -6px #999}.shadow4{box-shadow:3px 3px 15px #212121a8}.shadow6{box-shadow:0 10px 1px #ddd,0 10px 20px #ccc}.background{background-color:unset!important}@keyframes progress-bar-animation{to{background-position:0 -3000px}}@keyframes gradient{0%{background-position:0 50%}50%{background-position:100% 50%}to{background-position:0 50%}}h1,h2,h3,h4,h5,h6{font-weight:500;margin:unset}p{margin:unset}.c-bullet-list,.c-faq,.c-heading,.c-image-feature,.c-paragraph,.c-sub-heading{word-break:break-word}h1:empty:after,h2:empty:after,h3:empty:after,h4:empty:after,h5:empty:after,h6:empty:after,p:empty:after{content:"\00A0"}.w-3-4{width:75%}.w-1-2{width:50%}.tabs-container{display:flex}@media screen and (max-width:767px){.nav-menu{display:none}.nav-menu-mobile{align-items:center;display:flex}#faq-popup{left:5px!important;margin-left:0!important;width:98%!important}.video-container{width:100%!important}.autoplay .vjs-big-play-button{display:none!important}.autoplay:hover .vjs-control-bar{display:flex!important}}</style>
+<style>@font-face{font-display:block;font-family:Font Awesome\ 5 Free;font-style:normal;font-weight:400;src:url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-regular-400.eot);src:url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-regular-400.eot?#iefix) format("embedded-opentype"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-regular-400.woff2) format("woff2"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-regular-400.woff) format("woff"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-regular-400.ttf) format("truetype"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-regular-400.svg#fontawesome) format("svg")}.far{font-weight:400}@font-face{font-display:block;font-family:Font Awesome\ 5 Free;font-style:normal;font-weight:900;src:url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-solid-900.eot);src:url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-solid-900.eot?#iefix) format("embedded-opentype"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-solid-900.woff2) format("woff2"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-solid-900.woff) format("woff"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-solid-900.ttf) format("truetype"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-solid-900.svg#fontawesome) format("svg")}.fa,.far,.fas{font-family:Font Awesome\ 5 Free}.fa,.fas{font-weight:900}@font-face{font-display:block;font-family:Font Awesome\ 5 Brands;font-style:normal;font-weight:400;src:url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-brands-400.eot);src:url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-brands-400.eot?#iefix) format("embedded-opentype"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-brands-400.woff2) format("woff2"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-brands-400.woff) format("woff"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-brands-400.ttf) format("truetype"),url(https://stcdn.leadconnectorhq.com/funnel/fontawesome/webfonts/fa-brands-400.svg#fontawesome) format("svg")}.fab{font-family:Font Awesome\ 5 Brands;font-weight:400}</style>
+<style>:root{--animate-duration:1s;--animate-delay:1s;--animate-repeat:1}.animate__animated{animation-duration:1s;animation-duration:var(--animate-duration);animation-fill-mode:both}@media (prefers-reduced-motion:reduce),print{.animate__animated{animation-duration:1ms!important;animation-iteration-count:1!important;transition-duration:1ms!important}.animate__animated[class*=Out]{opacity:0}}@keyframes fadeIn{0%{opacity:0}to{opacity:1}}.animate__fadeIn{animation-name:fadeIn}@keyframes fadeInUp{0%{opacity:0;transform:translate3d(0,100%,0)}to{opacity:1;transform:translateZ(0)}}.animate__fadeInUp{animation-name:fadeInUp}@keyframes fadeInDown{0%{opacity:0;transform:translate3d(0,-100%,0)}to{opacity:1;transform:translateZ(0)}}.animate__fadeInDown{animation-name:fadeInDown}@keyframes fadeInLeft{0%{opacity:0;transform:translate3d(-100%,0,0)}to{opacity:1;transform:translateZ(0)}}.animate__fadeInLeft{animation-name:fadeInLeft}@keyframes fadeInRight{0%{opacity:0;transform:translate3d(100%,0,0)}to{opacity:1;transform:translateZ(0)}}.animate__fadeInRight{animation-name:fadeInRight}@keyframes slideInUp{0%{opacity:0;transform:translate3d(0,100%,0);visibility:visible}to{opacity:1;transform:translateZ(0)}}.animate__slideInUp{animation-name:slideInUp}@keyframes slideInDown{0%{opacity:0;transform:translate3d(0,-100%,0);visibility:visible}to{opacity:1;transform:translateZ(0)}}.animate__slideInDown{animation-name:slideInDown}@keyframes slideInLeft{0%{opacity:0;transform:translate3d(-100%,0,0);visibility:visible}to{opacity:1;transform:translateZ(0)}}.animate__slideInLeft{animation-name:slideInLeft}@keyframes slideInRight{0%{opacity:0;transform:translate3d(100%,0,0);visibility:visible}to{opacity:1;transform:translateZ(0)}}.animate__slideInRight{animation-name:slideInRight}@keyframes bounceIn{0%,20%,40%,60%,80%,to{animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;transform:scale3d(.3,.3,.3)}20%{transform:scale3d(1.1,1.1,1.1)}40%{transform:scale3d(.9,.9,.9)}60%{opacity:1;transform:scale3d(1.03,1.03,1.03)}80%{transform:scale3d(.97,.97,.97)}to{opacity:1;transform:scaleX(1)}}.animate__bounceIn{animation-duration:.75s;animation-duration:calc(var(--animate-duration)*.75);animation-name:bounceIn}@keyframes bounceInUp{0%,60%,75%,90%,to{animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;transform:translate3d(0,3000px,0) scaleY(5)}60%{opacity:1;transform:translate3d(0,-20px,0) scaleY(.9)}75%{transform:translate3d(0,10px,0) scaleY(.95)}90%{transform:translate3d(0,-5px,0) scaleY(.985)}to{transform:translateZ(0)}}.animate__bounceInUp{animation-name:bounceInUp}@keyframes bounceInDown{0%,60%,75%,90%,to{animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;transform:translate3d(0,-3000px,0) scaleY(3)}60%{opacity:1;transform:translate3d(0,25px,0) scaleY(.9)}75%{transform:translate3d(0,-10px,0) scaleY(.95)}90%{transform:translate3d(0,5px,0) scaleY(.985)}to{transform:translateZ(0)}}.animate__bounceInDown{animation-name:bounceInDown}@keyframes bounceInLeft{0%,60%,75%,90%,to{animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;transform:translate3d(-3000px,0,0) scaleX(3)}60%{opacity:1;transform:translate3d(25px,0,0) scaleX(1)}75%{transform:translate3d(-10px,0,0) scaleX(.98)}90%{transform:translate3d(5px,0,0) scaleX(.995)}to{transform:translateZ(0)}}.animate__bounceInLeft{animation-name:bounceInLeft}@keyframes bounceInRight{0%,60%,75%,90%,to{animation-timing-function:cubic-bezier(.215,.61,.355,1)}0%{opacity:0;transform:translate3d(3000px,0,0) scaleX(3)}60%{opacity:1;transform:translate3d(-25px,0,0) scaleX(1)}75%{transform:translate3d(10px,0,0) scaleX(.98)}90%{transform:translate3d(-5px,0,0) scaleX(.995)}to{transform:translateZ(0)}}.animate__bounceInRight{animation-name:bounceInRight}@keyframes flip{0%{animation-timing-function:ease-out;opacity:0;transform:perspective(400px) scaleX(1) translateZ(0) rotateY(-1turn)}40%{animation-timing-function:ease-out;transform:perspective(400px) scaleX(1) translateZ(150px) rotateY(-190deg)}50%{animation-timing-function:ease-in;transform:perspective(400px) scaleX(1) translateZ(150px) rotateY(-170deg)}80%{animation-timing-function:ease-in;transform:perspective(400px) scale3d(.95,.95,.95) translateZ(0) rotateY(0deg)}to{animation-timing-function:ease-in;opacity:1;transform:perspective(400px) scaleX(1) translateZ(0) rotateY(0deg)}}.animate__animated.animate__flip{animation-name:flip;backface-visibility:visible}@keyframes flipInX{0%{animation-timing-function:ease-in;opacity:0;transform:perspective(400px) rotateX(90deg)}40%{animation-timing-function:ease-in;transform:perspective(400px) rotateX(-20deg)}60%{opacity:1;transform:perspective(400px) rotateX(10deg)}80%{transform:perspective(400px) rotateX(-5deg)}to{transform:perspective(400px)}}.animate__flipInX{animation-name:flipInX;backface-visibility:visible!important}@keyframes flipInY{0%{animation-timing-function:ease-in;opacity:0;transform:perspective(400px) rotateY(90deg)}40%{animation-timing-function:ease-in;transform:perspective(400px) rotateY(-20deg)}60%{opacity:1;transform:perspective(400px) rotateY(10deg)}80%{transform:perspective(400px) rotateY(-5deg)}to{transform:perspective(400px)}}.animate__flipInY{animation-name:flipInY;backface-visibility:visible!important}@keyframes rollIn{0%{opacity:0;transform:translate3d(-100%,0,0) rotate(-120deg)}to{opacity:1;transform:translateZ(0)}}.animate__rollIn{animation-name:rollIn}@keyframes zoomIn{0%{opacity:0;transform:scale3d(.3,.3,.3)}50%{opacity:1}}.animate__zoomIn{animation-name:zoomIn}@keyframes lightSpeedInLeft{0%{opacity:0;transform:translate3d(-100%,0,0) skewX(30deg)}60%{opacity:1;transform:skewX(-20deg)}80%{transform:skewX(5deg)}to{transform:translateZ(0)}}.animate__lightSpeedInLeft{animation-name:lightSpeedInLeft;animation-timing-function:ease-out}@keyframes lightSpeedInRight{0%{opacity:0;transform:translate3d(100%,0,0) skewX(-30deg)}60%{opacity:1;transform:skewX(20deg)}80%{transform:skewX(-5deg)}to{transform:translateZ(0)}}.animate__lightSpeedInRight{animation-name:lightSpeedInRight;animation-timing-function:ease-out}</style>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Inter:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/tsagNON6.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/D3MasRw6.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/1SY07QM5.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/B1OfESXh.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/BA1TxP9x.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/hB-WQArT.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/t2tEPPB1.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/Cz2d-SU_.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/-bT25qVP.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/EomkgWBl.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/DasPK9KJ.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/B2xyKxzy.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/385doWbb.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/-BecSdpT.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/C4vKIRb0.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/DW-3PSLe.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/Bp5IZbwA.js">
+<link  as="script" crossorigin href="https://stcdn.leadconnectorhq.com/_preview/PC6EP7hc.js">
+<link rel="icon" href="https://stcdn.leadconnectorhq.com/funnel/icon/favicon.ico">
+<meta property="og:type" content="website">
+<meta property="twitter:type" content="website">
+<meta name="robots" content="noindex">
+<script type="module" src="https://stcdn.leadconnectorhq.com/_preview/tsagNON6.js" crossorigin></script>
+<script id="unhead:payload" type="application/json">{"title":""}</script></head><body><div id="__nuxt"><!--[--><!--[--><div class="bgCover bg-fixed"></div><!--[--><!--nuxt-delay-hydration-component--><!--[--><div><!--[--><div><!----><!----><div><div id="nav-menu-popup" style="display:none;" class="hide"><div class="nav-menu-body"><i class="close-menu fas fa-times"></i><ul class="nav-menu"><!--[--><!--]--></ul></div></div></div><!----><!--[--><!----><!--]--><!----><div id="preview-container" class="preview-container hl_page-preview--content"><div><!----><!--[--><!--[--><div class="fullSection noBorder radius0 none c-section c-wrapper section-UqDbNGodm3" style="" id="section-UqDbNGodm3"><!----><!----><div class="inner"><!----><!--[--><!--[--><div class="row-align-center noBorder radius0 none c-row c-wrapper row-cS6hRPiiiQ" id="row-cS6hRPiiiQ"><!----><!----><div class="inner"><!----><!--[--><!--[--><div class="noBorder radius0 none c-column c-wrapper col-kAijOQWdjN" id="col-kAijOQWdjN"><!----><!----><div class="vertical inner"><!----><!--[--><!--[--><div id="custom-code-iN4rMa20s0" class="c-custom-code c-wrapper custom-code-iN4rMa20s0"><!----><!----><!----><!----><!----><!----><!----><span></span><div id="custom-code-iN4rMa20s0" class="custom-code-container ccustom-code-iN4rMa20s0"><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ayan Imran | Professional Website Designer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #E5E7EB;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+            transition: all 0.3s ease;
+        }
+
+        .light-mode {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+            color: #1e293b;
+        }
+
+        /* Global Container */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+            padding: 0 20px;
+        }
+
+        /* Navigation - Fixed Alignment */
+        .nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            padding: 1.2rem 0;
+            border-bottom: 1px solid rgba(99, 102, 241, 0.3);
+        }
+
+        .light-mode .nav {
+            background: rgba(248, 250, 252, 0.95);
+            border-bottom: 1px solid rgba(99, 102, 241, 0.3);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% 200%;
+            animation: gradientShift 3s ease infinite;
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #E5E7EB;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            position: relative;
+            font-size: 1.1rem;
+        }
+
+        .light-mode .nav-links a {
+            color: #475569;
+        }
+
+        .nav-links a:hover {
+            color: #6366f1;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .theme-toggle {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            border: none;
+            cursor: pointer;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+        }
+
+        .theme-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .light-mode .hero {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .welcome-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(139, 92, 246, 0.2));
+            border: 2px solid rgba(99, 102, 241, 0.3);
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            margin-bottom: 3rem;
+            color: #6366f1;
+            font-weight: 700;
+            font-size: 1.2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .light-mode .welcome-badge {
+            color: #6366f1;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1));
+        }
+
+        .hero h1 {
+            font-size: 5rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% 200%;
+            animation: gradientShift 3s ease infinite;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            color: #94a3b8;
+            margin-bottom: 2.5rem;
+            font-weight: 400;
+        }
+
+        .light-mode .hero h2 {
+            color: #64748b;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            color: #cbd5e1;
+            margin-bottom: 4rem;
+            line-height: 1.8;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .light-mode .hero p {
+            color: #475569;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: white;
+            padding: 1.5rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+            font-size: 1.2rem;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(99, 102, 241, 0.4);
+            gap: 1.5rem;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: #6366f1;
+            padding: 1.5rem 3rem;
+            border: 3px solid #6366f1;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+
+        .light-mode .btn-secondary {
+            color: #6366f1;
+            border-color: #6366f1;
+        }
+
+        .btn-secondary:hover {
+            background: #6366f1;
+            color: white;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(99, 102, 241, 0.3);
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Enhanced Graphics - Floating Elements */
+        .floating-elements {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .floating-element {
+            position: absolute;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.15));
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+            filter: blur(1px);
+        }
+
+        .floating-element:nth-child(1) {
+            width: 120px;
+            height: 120px;
+            top: 15%;
+            left: 8%;
+            animation-delay: 0s;
+        }
+
+        .floating-element:nth-child(2) {
+            width: 180px;
+            height: 180px;
+            top: 65%;
+            right: 8%;
+            animation-delay: 2s;
+        }
+
+        .floating-element:nth-child(3) {
+            width: 100px;
+            height: 100px;
+            bottom: 15%;
+            left: 15%;
+            animation-delay: 4s;
+        }
+
+        .floating-element:nth-child(4) {
+            width: 160px;
+            height: 160px;
+            top: 25%;
+            right: 12%;
+            animation-delay: 6s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+            50% { transform: translateY(-30px) rotate(180deg) scale(1.1); }
+        }
+
+        /* Falling Letters Animation */
+        .falling-letters {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .falling-letter {
+            position: absolute;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: rgba(99, 102, 241, 0.25);
+            animation: fall linear infinite;
+            font-family: 'Courier New', monospace;
+            text-shadow: 0 0 10px rgba(99, 102, 241, 0.3);
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-100px) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Sections with Maximum Width */
+        .section {
+            padding: 8rem 20px;
+            width: 100%;
+        }
+
+        .section-dark {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%);
+        }
+
+        .light-mode .section-dark {
+            background: linear-gradient(135deg, #e2e8f0 0%, #f1f5f9 50%, #f8fafc 100%);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 4rem;
+            font-weight: bold;
+            margin-bottom: 2rem;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% 200%;
+            animation: gradientShift 3s ease infinite;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.4rem;
+            color: #94a3b8;
+            margin-bottom: 5rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .light-mode .section-subtitle {
+            color: #64748b;
+        }
+
+        /* Projects Grid - Maximum Width */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 3rem;
+            margin-top: 5rem;
+            width: 100%;
+        }
+
+        .project-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(51, 65, 85, 0.9));
+            border-radius: 25px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            transition: all 0.4s ease;
+            border: 2px solid rgba(99, 102, 241, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .light-mode .project-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(248, 250, 252, 0.95));
+            border: 2px solid rgba(99, 102, 241, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(99, 102, 241, 0.3);
+            border-color: #6366f1;
+        }
+
+        .project-image {
+            width: 100%;
+            height: 250px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            font-weight: bold;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.2), transparent);
+            transform: translateX(-100%);
+            transition: transform 0.8s;
+        }
+
+        .project-card:hover .project-image::before {
+            transform: translateX(100%);
+        }
+
+        .project-content {
+            padding: 2.5rem;
+        }
+
+        .project-category {
+            display: inline-block;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+        }
+
+        .project-title {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            color: #f8fafc;
+        }
+
+        .light-mode .project-title {
+            color: #1e293b;
+        }
+
+        .project-description {
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .light-mode .project-description {
+            color: #64748b;
+        }
+
+        .project-link {
+            color: #93c5fd;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            transition: all 0.3s ease;
+            font-size: 1.1rem;
+        }
+
+        .light-mode .project-link {
+            color: #6366f1;
+        }
+
+        .project-link:hover {
+            gap: 1.5rem;
+            color: #6366f1;
+        }
+
+        /* About Section - Improved Color Scheme */
+        .about-section {
+            background: linear-gradient(135deg, #1a2238 0%, #2d3748 50%, #4a5568 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .light-mode .about-section {
+            background: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 50%, #d1d9e6 100%);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: center;
+            width: 100%;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .profile-image {
+            width: 100%;
+            border-radius: 25px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+            border: 3px solid rgba(99, 102, 241, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .about-image:hover .profile-image {
+            transform: scale(1.05);
+            border-color: #6366f1;
+        }
+
+        .about-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-text {
+            color: #e2e8f0;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            font-size: 1.2rem;
+            background: rgba(30, 41, 59, 0.5);
+            padding: 2rem;
+            border-radius: 20px;
+            border-left: 4px solid #6366f1;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .light-mode .about-text {
+            color: #4a5568;
+            background: rgba(255, 255, 255, 0.7);
+            border-left: 4px solid #6366f1;
+        }
+
+        .skills-grid {
+            display: grid;
+            gap: 2.5rem;
+        }
+
+        .skill-item {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.7), rgba(51, 65, 85, 0.7));
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+
+        .light-mode .skill-item {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(248, 250, 252, 0.8));
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+
+        .skill-item:hover {
+            transform: translateX(10px);
+            border-color: #6366f1;
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.2);
+        }
+
+        .skill-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+        }
+
+        .skill-item:hover .skill-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .skill-content {
+            flex: 1;
+        }
+
+        .skill-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .skill-name {
+            font-weight: 700;
+            color: #f8fafc;
+            font-size: 1.3rem;
+        }
+
+        .light-mode .skill-name {
+            color: #1e293b;
+        }
+
+        .skill-percentage {
+            color: #93c5fd;
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        .light-mode .skill-percentage {
+            color: #6366f1;
+        }
+
+        .skill-bar {
+            width: 100%;
+            height: 12px;
+            background: rgba(30, 41, 59, 0.6);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .light-mode .skill-bar {
+            background: rgba(203, 213, 225, 0.6);
+        }
+
+        .skill-progress {
+            height: 100%;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            border-radius: 6px;
+            animation: fillBar 2s ease-in-out;
+            position: relative;
+        }
+
+        .skill-progress::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes fillBar {
+            from { width: 0%; }
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+
+        /* Contact Section - FIXED FOR MOBILE */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            width: 100%;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+            width: 100%;
+        }
+
+        /* FIXED: Contact items width issue */
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(51, 65, 85, 0.8));
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(99, 102, 241, 0.2);
+            backdrop-filter: blur(10px);
+            width: 100%;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+
+        .light-mode .contact-item {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(248, 250, 252, 0.9));
+            border: 2px solid rgba(99, 102, 241, 0.2);
+        }
+
+        .contact-item:hover {
+            transform: translateX(15px);
+            border-color: #6366f1;
+            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2);
+        }
+
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+            flex-shrink: 0;
+        }
+
+        .contact-details {
+            flex: 1;
+            min-width: 0; /* Prevents text overflow */
+        }
+
+        .contact-details h3 {
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: #f8fafc;
+            font-size: 1.4rem;
+            word-wrap: break-word;
+        }
+
+        .light-mode .contact-details h3 {
+            color: #1e293b;
+        }
+
+        .contact-details a, .contact-details p {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .light-mode .contact-details a, .light-mode .contact-details p {
+            color: #64748b;
+        }
+
+        .contact-details a:hover {
+            color: #6366f1;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+            width: 100%;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 100%;
+        }
+
+        .form-label {
+            font-weight: 700;
+            color: #f8fafc;
+            font-size: 1.2rem;
+        }
+
+        .light-mode .form-label {
+            color: #1e293b;
+        }
+
+        .form-input, .form-textarea {
+            padding: 1.5rem;
+            border: 2px solid rgba(99, 102, 241, 0.3);
+            border-radius: 15px;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            background: rgba(30, 41, 59, 0.6);
+            color: #f8fafc;
+            backdrop-filter: blur(10px);
+            width: 100%;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+
+        .light-mode .form-input, .light-mode .form-textarea {
+            border-color: rgba(99, 102, 241, 0.3);
+            background: rgba(255, 255, 255, 0.9);
+            color: #1e293b;
+        }
+
+        .form-input:focus, .form-textarea:focus {
+            outline: none;
+            border-color: #6366f1;
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+            background: rgba(30, 41, 59, 0.8);
+        }
+
+        .light-mode .form-input:focus, .light-mode .form-textarea:focus {
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 160px;
+        }
+
+        .contact-form .btn-primary {
+            width: 100%;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #cbd5e1;
+            text-align: center;
+            padding: 4rem 20px;
+            width: 100%;
+        }
+
+        .light-mode .footer {
+            background: linear-gradient(135deg, #e2e8f0 0%, #f1f5f9 100%);
+            color: #64748b;
+        }
+
+        .footer-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .heart {
+            color: #6366f1;
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.3rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-menu-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* Additional Elements for Enhanced Design */
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #6366f1, transparent);
+            margin: 4rem auto;
+            width: 80%;
+        }
+
+        .stats-section {
+            padding: 6rem 0;
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(51, 65, 85, 0.8));
+        }
+
+        .light-mode .stats-section {
+            background: linear-gradient(135deg, rgba(248, 250, 252, 0.8), rgba(226, 232, 240, 0.8));
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 3rem;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 2rem;
+        }
+
+        .stat-number {
+            font-size: 4rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .stat-label {
+            font-size: 1.3rem;
+            color: #94a3b8;
+        }
+
+        .light-mode .stat-label {
+            color: #64748b;
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            padding: 8rem 0;
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+        }
+
+        .light-mode .testimonials-section {
+            background: linear-gradient(135deg, #e2e8f0 0%, #f1f5f9 100%);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .testimonial-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(51, 65, 85, 0.9));
+            padding: 3rem;
+            border-radius: 20px;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .light-mode .testimonial-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(248, 250, 252, 0.9));
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            border-color: #6366f1;
+            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: #cbd5e1;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        .light-mode .testimonial-text {
+            color: #64748b;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .author-info h4 {
+            color: #f8fafc;
+            margin-bottom: 0.5rem;
+        }
+
+        .light-mode .author-info h4 {
+            color: #1e293b;
+        }
+
+        .author-info p {
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        .light-mode .author-info p {
+            color: #64748b;
+        }
+
+        /* Responsive Design - FIXED FOR MOBILE */
+        @media (max-width: 1200px) {
+            .nav-container,
+            .hero-content,
+            .section {
+                padding-left: 40px;
+                padding-right: 40px;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+            
+            .about-image {
+                order: -1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-container,
+            .hero-content,
+            .section {
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+            
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 6rem 20px;
+            }
+            
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+            
+            .stats-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .nav-links.active {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(15, 23, 42, 0.98);
+                padding: 2.5rem;
+                gap: 2rem;
+                backdrop-filter: blur(20px);
+            }
+            
+            .light-mode .nav-links.active {
+                background: rgba(248, 250, 252, 0.98);
+            }
+
+            /* Mobile-specific form fixes */
+            .form-input, .form-textarea {
+                padding: 1.2rem;
+                font-size: 1rem;
+            }
+            
+            .contact-form .btn-primary {
+                padding: 1.2rem 2rem;
+                font-size: 1.1rem;
+            }
+            
+            /* FIXED: Contact items mobile layout */
+            .contact-item {
+                padding: 1.5rem;
+                gap: 1.5rem;
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+            
+            .contact-details {
+                width: 100%;
+            }
+            
+            .contact-details h3 {
+                font-size: 1.2rem;
+            }
+            
+            .contact-details a, .contact-details p {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.6rem;
+            }
+            
+            .section-title {
+                font-size: 3rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                max-width: 280px;
+                justify-content: center;
+            }
+            
+            .whatsapp-button {
+                width: 60px;
+                height: 60px;
+                font-size: 1.7rem;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            /* Extra small screen fixes */
+            .contact-item {
+                padding: 1.2rem;
+                gap: 1.2rem;
+            }
+            
+            .contact-icon {
+                width: 50px;
+                height: 50px;
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Enhanced Graphics -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="welcome-badge">
+                <i class="fas fa-sparkle"></i>
+                Welcome to my Portfolio
+            </div>
+            <h1>Ayan Imran</h1>
+            <h2>Professional Website Designer</h2>
+            <p>Crafting beautiful, interactive experiences that blend design and technology to create memorable digital products.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">
+                    View My Work
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn-secondary">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+        
+        <!-- Enhanced Floating Graphics -->
+        <div class="floating-elements">
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+            <div class="floating-element"></div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/923210678800?text=Hi%20Ayan,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project" target="_blank" class="whatsapp-button">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Falling Letters -->
+    <div class="falling-letters" id="fallingLetters"></div>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Projects Completed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">40+</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Awards Won</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section with Updated Projects -->
+    <section class="section section-dark" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A collection of my recent work showcasing web design, development, and digital solutions</p>
+            
+            <div class="projects-grid">
+                <!-- BrightPath Advisors -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4f46e5, #7c3aed);">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Business Website</span>
+                        <h3 class="project-title">BrightPath Advisors</h3>
+                        <p class="project-description">Professional business advisory website with modern design and responsive layout for corporate services</p>
+                        <a href="https://ayanimran2245.wixsite.com/brightpath-advisors" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- PixelWave Studio -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #ec4899, #d946ef);">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Design Studio</span>
+                        <h3 class="project-title">PixelWave Studio</h3>
+                        <p class="project-description">Creative design studio website showcasing digital artwork and premium design services</p>
+                        <a href="https://ayanimran2245.wixsite.com/pixelwave-studio" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Explore Tour -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #059669, #0d9488);">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Travel & Tourism</span>
+                        <h3 class="project-title">Explore Tour</h3>
+                        <p class="project-description">Beautiful travel website for Northern area trips with booking functionality and stunning destination galleries</p>
+                        <a href="https://app.nextlevelhorsebusinesses.com/v2/preview/6skyiFU7Cu4clK61L55P" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- My Designs -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #dc2626, #ea580c);">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Interior Design</span>
+                        <h3 class="project-title">My Designs</h3>
+                        <p class="project-description">Premium interior design portfolio showcasing best interior designs with interactive room visualizations</p>
+                        <a href="https://app.nextlevelhorsebusinesses.com/v2/preview/dd0Fk32yF0eOsPWlBbIA" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- IT Consulting & Services -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #2563eb, #1d4ed8);">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">IT Services</span>
+                        <h3 class="project-title">IT Consulting & Services</h3>
+                        <p class="project-description">Professional IT services website with service catalog, client testimonials, and consultation booking</p>
+                        <a href="https://ayanimran2245.wixsite.com/digital-products-s-1" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Anker Store -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">E-commerce</span>
+                        <h3 class="project-title">Anker Store</h3>
+                        <p class="project-description">Modern e-commerce platform for all types of mobile accessories with secure payment and fast delivery</p>
+                        <a href="https://app.nextlevelhorsebusinesses.com/v2/preview/4x6LnsZ8s8newS3fhFjr" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- FreshMart Store -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #10b981, #047857);">
+                        <i class="fas fa-shopping-basket"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Grocery Store</span>
+                        <h3 class="project-title">FreshMart Store</h3>
+                        <p class="project-description">Online grocery store for purchasing fresh dairy products and vegetables with home delivery service</p>
+                        <a href="https://app.nextlevelhorsebusinesses.com/v2/preview/M8MdFP3SBYmYlE2cy0XA" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Water Adventures Swim Camp -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #0ea5e9, #0369a1);">
+                        <i class="fas fa-swimmer"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Swimming School</span>
+                        <h3 class="project-title">Water Adventures Swim Camp</h3>
+                        <p class="project-description">Swimming school website with class schedules, instructor profiles, and online registration system</p>
+                        <a href="https://app.nextlevelhorsebusinesses.com/v2/preview/NWLsMnUoaR9wphWbqx4U" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Rider's Haven -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #8b5cf6, #a855f7);">
+                        <i class="fas fa-horse-head"></i>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Riding School</span>
+                        <h3 class="project-title">Rider's Haven</h3>
+                        <p class="project-description">Equestrian center website offering riding lessons with instructor profiles and class booking system</p>
+                        <a href="https://app.nextlevelhorsebusinesses.com/v2/preview/Qimq8eKpvpEXwEsueCpm" target="_blank" class="project-link">
+                            Live Demo
+                            <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <p class="section-subtitle">What my clients say about working with me</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Ayan delivered an outstanding website that perfectly captured our brand vision. His attention to detail and technical expertise made the entire process smooth and efficient."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JS</div>
+                        <div class="author-info">
+                            <h4>John Smith</h4>
+                            <p>CEO, BrightPath Advisors</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Working with Ayan was a game-changer for our business. He created a stunning e-commerce platform that significantly increased our online sales and customer engagement."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SA</div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Founder, PixelWave Studio</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Ayan's ability to understand our needs and translate them into a functional, beautiful website was impressive. His communication throughout the project was excellent."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h4>Michael Roberts</h4>
+                            <p>Director, Explore Tour</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+              <div class="about-image">
+    <img src="https://i.postimg.cc/HLDQrkY9/3.jpg" alt="Ayan Imran" class="profile-image">
+</div>
+                <div class="about-content">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="about-text">
+                        I'm Ayan Imran, a passionate website designer and developer based in Lahore, Pakistan. 
+                        With expertise in modern web technologies and design principles, I create digital 
+                        experiences that are not only visually stunning but also highly functional and user-friendly.
+                        I specialize in creating responsive websites, web applications, and e-commerce solutions 
+                        that drive business growth and enhance user engagement.
+                    </div>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="skill-content">
+                                <div class="skill-header">
+                                    <span class="skill-name">Web Design</span>
+                                    <span class="skill-percentage">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="skill-content">
+                                <div class="skill-header">
+                                    <span class="skill-name">Frontend Development</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="skill-content">
+                                <div class="skill-header">
+                                    <span class="skill-name">Responsive Design</span>
+                                    <span class="skill-percentage">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 92%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="skill-content">
+                                <div class="skill-header">
+                                    <span class="skill-name">Performance Optimization</span>
+                                    <span class="skill-percentage">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to start your project? Let's discuss your ideas and create something amazing together.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="/cdn-cgi/l/email-protection#b6d7cfd7d898dfdbc4d7d89884848283f6d1dbd7dfda98d5d9db"><span class="__cf_email__" data-cfemail="02637b636c2c6b6f70636c2c3030363742656f636b6e2c616d6f">[email&#160;protected]</span></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <a href="tel:+923210678800">+92 321 0678800</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Lahore, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" action="https://formsubmit.co/ayan.imran.2245@gmail.com" method="POST">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="New Portfolio Message from Ayan Imran's Portfolio">
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="Your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" placeholder="your.email@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">Message</label>
+                        <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">
+                        Send Message
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <span>Made with</span>
+            <span class="heart"><i class="fas fa-heart"></i></span>
+            <span>by Ayan Imran</span>
+        </div>
+        <p>© 2024 All rights reserved. Crafted with modern web technologies.</p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = themeToggle.querySelector('i');
+        
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('light-mode');
+            if (document.body.classList.contains('light-mode')) {
+                themeIcon.className = 'fas fa-moon';
+                localStorage.setItem('theme', 'light');
+            } else {
+                themeIcon.className = 'fas fa-sun';
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+
+        // Load saved theme
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            document.body.classList.add('light-mode');
+            themeIcon.className = 'fas fa-moon';
+        }
+
+        // Falling Letters Animation
+        function createFallingLetters() {
+            const container = document.getElementById('fallingLetters');
+            const chars = 'PORTFOLIOAYANIMRANWEBDESIGNERREACTNEXTJSTYPESCRIPT';
+            
+            for (let i = 0; i < 35; i++) {
+                const letter = document.createElement('div');
+                letter.className = 'falling-letter';
+                letter.textContent = chars[Math.floor(Math.random() * chars.length)];
+                letter.style.left = Math.random() * 100 + 'vw';
+                letter.style.animationDuration = (5 + Math.random() * 8) + 's';
+                letter.style.animationDelay = (Math.random() * 5) + 's';
+                letter.style.fontSize = (Math.random() * 12 + 16) + 'px';
+                container.appendChild(letter);
+            }
+        }
+
+        createFallingLetters();
+
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.querySelector('i').className = 
+                navLinks.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    navLinks.classList.remove('active');
+                    mobileMenuBtn.querySelector('i').className = 'fas fa-bars';
+                }
+            });
+        });
+
+        // Add scroll animation to elements
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all project cards and skill items
+        document.querySelectorAll('.project-card, .skill-item, .contact-item, .stat-item, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html></div><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></div><!--]--><!--]--></div><!----><!----><!----><!----><span></span><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></div><!--]--><!--]--></div><!----><!----><!----><!----><span></span><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></div><!--]--><!--]--></div><!----><!----><!----><!----><span></span><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></div><!--]--><!--]--></div></div><!----><!----></div><!--]--></div><!--]--><!--]--><!--]--><!--]--></div><div id="teleports"></div><script type="application/json" data-nuxt-data="nuxt-app" data-ssr="true" id="__NUXT_DATA__">[["ShallowReactive",1],{"data":2,"state":425,"once":538,"_errors":539,"serverRendered":57},["ShallowReactive",3],{"pageData":4},{"elements":5,"popup":365,"fontsToLoad":366,"customFonts":367,"meta":368,"domainName":-1,"pageUrl":-1,"pageId":369,"pageName":370,"locationId":371,"headerCode":54,"footerCode":54,"popupsList":372,"favicon":420,"globalHeadTrackingCode":54,"globalBodyTrackingCode":54,"funnelId":421,"funnelName":422,"stepId":423,"affiliateId":-1,"cookieConsent":-1,"disablePageLevelCookieConsent":50,"pixelToInit":424,"isOptimisePageLoad":57,"backgroundSettingsClass":56},[6,10,187,302,352],{"id":7,"child":8},"hl_main",[9],"section-UqDbNGodm3",{"id":9,"type":11,"child":12,"class":14,"styles":23,"extra":45,"wrapper":63,"meta":11,"tagName":64,"title":65,"mobileStyles":66,"mobileWrapper":70,"_id":9,"element":71},"section",[13],"row-cS6hRPiiiQ",{"width":15,"borders":17,"borderRadius":19,"radiusEdge":21},{"value":16},"fullSection",{"value":18},"noBorder",{"value":20},"radius0",{"value":22},"none",{"boxShadow":24,"paddingLeft":25,"paddingRight":28,"paddingBottom":29,"paddingTop":30,"marginTop":31,"marginBottom":32,"marginLeft":33,"marginRight":34,"backgroundColor":35,"background":37,"backdropFilter":38,"borderColor":39,"borderWidth":41,"borderStyle":43},{"value":22},{"unit":26,"value":27},"px",0,{"value":27,"unit":26},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"value":36},"var(--transparent)",{"value":22},{"value":22},{"value":40},"var(--black)",{"value":42,"unit":26},"2",{"value":44},"solid",{"sticky":46,"visibility":48,"bgImage":51,"allowRowMaxWidth":58,"customClass":59,"elementScreenshot":61},{"value":47},"noneSticky",{"value":49},{"hideDesktop":50,"hideMobile":50},false,{"value":52},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},"image","","1","bgCover",true,{"value":57},{"value":60},[],{"value":62},[],{},"c-section","Section",{"paddingTop":67,"marginRight":69},{"unit":26,"value":68},20,{"unit":26,"value":27},{},{"id":9,"type":11,"child":72,"class":73,"styles":79,"extra":95,"wrapper":106,"meta":11,"tagName":64,"title":65,"mobileStyles":107,"mobileWrapper":111,"_id":9,"element":112,"updated":57},[13],{"width":74,"borders":76,"borderRadius":77,"radiusEdge":78},{"value":75},"wideSection",{"value":18},{"value":20},{"value":22},{"boxShadow":80,"paddingLeft":81,"paddingRight":82,"paddingBottom":83,"paddingTop":84,"marginTop":85,"marginBottom":86,"marginLeft":87,"marginRight":88,"backgroundColor":89,"background":90,"backdropFilter":91,"borderColor":92,"borderWidth":93,"borderStyle":94},{"value":22},{"unit":26,"value":27},{"value":27,"unit":26},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"value":36},{"value":22},{"value":22},{"value":40},{"value":42,"unit":26},{"value":44},{"sticky":96,"visibility":97,"bgImage":99,"allowRowMaxWidth":101,"customClass":102,"elementScreenshot":104},{"value":47},{"value":98},{"hideDesktop":50,"hideMobile":50},{"value":100},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},{"value":57},{"value":103},[],{"value":105},[],{},{"paddingTop":108,"marginRight":109},{"unit":26,"value":68},{"unit":26,"value":110},-15,{},{"id":9,"type":11,"child":113,"class":114,"styles":119,"extra":135,"wrapper":146,"meta":11,"tagName":64,"title":65,"mobileStyles":147,"mobileWrapper":149,"_id":9,"element":150,"updated":57},[13],{"width":115,"borders":116,"borderRadius":117,"radiusEdge":118},{"value":16},{"value":18},{"value":20},{"value":22},{"boxShadow":120,"paddingLeft":121,"paddingRight":122,"paddingBottom":123,"paddingTop":124,"marginTop":125,"marginBottom":126,"marginLeft":127,"marginRight":128,"backgroundColor":129,"background":130,"backdropFilter":131,"borderColor":132,"borderWidth":133,"borderStyle":134},{"value":22},{"unit":26,"value":27},{"value":27,"unit":26},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"value":36},{"value":22},{"value":22},{"value":40},{"value":42,"unit":26},{"value":44},{"sticky":136,"visibility":137,"bgImage":139,"allowRowMaxWidth":141,"customClass":142,"elementScreenshot":144},{"value":47},{"value":138},{"hideDesktop":50,"hideMobile":50},{"value":140},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},{"value":57},{"value":143},[],{"value":145},[],{},{"paddingTop":148},{"unit":26,"value":68},{},{"id":9,"type":11,"child":151,"class":152,"styles":157,"extra":173,"wrapper":184,"meta":11,"tagName":64,"title":65,"mobileStyles":185,"mobileWrapper":186,"_id":9},[13],{"width":153,"borders":154,"borderRadius":155,"radiusEdge":156},{"value":16},{"value":18},{"value":20},{"value":22},{"boxShadow":158,"paddingLeft":159,"paddingRight":160,"paddingBottom":161,"paddingTop":162,"marginTop":163,"marginBottom":164,"marginLeft":165,"marginRight":166,"backgroundColor":167,"background":168,"backdropFilter":169,"borderColor":170,"borderWidth":171,"borderStyle":172},{"value":22},{"unit":26,"value":27},{"value":27,"unit":26},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"value":36},{"value":22},{"value":22},{"value":40},{"value":42,"unit":26},{"value":44},{"sticky":174,"visibility":175,"bgImage":177,"allowRowMaxWidth":179,"customClass":180,"elementScreenshot":182},{"value":47},{"value":176},{"hideDesktop":50,"hideMobile":50},{"value":178},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},{"value":57},{"value":181},[],{"value":183},[],{},{},{},{"id":13,"type":188,"child":189,"class":191,"styles":197,"extra":209,"wrapper":219,"tagName":225,"meta":188,"title":226,"mobileStyles":227,"mobileWrapper":230,"element":232},"row",[190],"col-kAijOQWdjN",{"alignRow":192,"borders":194,"borderRadius":195,"radiusEdge":196},{"value":193},"row-align-center",{"value":18},{"value":20},{"value":22},{"boxShadow":198,"paddingLeft":199,"paddingRight":200,"paddingTop":201,"paddingBottom":202,"backgroundColor":203,"background":204,"backdropFilter":205,"borderColor":206,"borderWidth":207,"borderStyle":208},{"value":22},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"value":36},{"value":22},{"value":22},{"value":40},{"value":42,"unit":26},{"value":44},{"visibility":210,"bgImage":212,"rowWidth":214,"customClass":217},{"value":211},{"hideDesktop":50,"hideMobile":50},{"value":213},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},{"value":215,"unit":216},100,"%",{"value":218},[],{"marginTop":220,"marginBottom":221,"marginLeft":222,"marginRight":224},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":54,"value":223},"auto",{"unit":54,"value":223},"c-row","1 Column Row",{"paddingLeft":228,"paddingRight":229},{"unit":26,"value":27},{"unit":26,"value":27},{"marginLeft":231},{"unit":26,"value":27},{"id":13,"type":188,"child":233,"class":234,"styles":239,"extra":251,"wrapper":259,"tagName":225,"meta":188,"title":226,"mobileStyles":264,"mobileWrapper":265,"element":266},[190],{"alignRow":235,"borders":236,"borderRadius":237,"radiusEdge":238},{"value":193},{"value":18},{"value":20},{"value":22},{"boxShadow":240,"paddingLeft":241,"paddingRight":242,"paddingTop":243,"paddingBottom":244,"backgroundColor":245,"background":246,"backdropFilter":247,"borderColor":248,"borderWidth":249,"borderStyle":250},{"value":22},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"value":36},{"value":22},{"value":22},{"value":40},{"value":42,"unit":26},{"value":44},{"visibility":252,"bgImage":254,"rowWidth":256,"customClass":257},{"value":253},{"hideDesktop":50,"hideMobile":50},{"value":255},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},{"value":215,"unit":216},{"value":258},[],{"marginTop":260,"marginBottom":261,"marginLeft":262,"marginRight":263},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":54,"value":223},{"unit":54,"value":223},{},{},{"id":13,"type":188,"child":267,"class":268,"styles":273,"extra":287,"wrapper":295,"tagName":225,"meta":188,"title":226,"mobileStyles":300,"mobileWrapper":301},[190],{"alignRow":269,"borders":270,"borderRadius":271,"radiusEdge":272},{"value":193},{"value":18},{"value":20},{"value":22},{"boxShadow":274,"paddingLeft":275,"paddingRight":277,"paddingTop":278,"paddingBottom":280,"backgroundColor":281,"background":282,"backdropFilter":283,"borderColor":284,"borderWidth":285,"borderStyle":286},{"value":22},{"value":276,"unit":26},5,{"value":276,"unit":26},{"value":279,"unit":26},10,{"value":279,"unit":26},{"value":36},{"value":22},{"value":22},{"value":40},{"value":42,"unit":26},{"value":44},{"visibility":288,"bgImage":290,"rowWidth":292,"customClass":293},{"value":289},{"hideDesktop":50,"hideMobile":50},{"value":291},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},{"value":215,"unit":216},{"value":294},[],{"marginTop":296,"marginBottom":297,"marginLeft":298,"marginRight":299},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":54,"value":223},{"unit":54,"value":223},{},{},{"id":190,"type":303,"child":304,"class":306,"styles":310,"extra":323,"wrapper":339,"tagName":344,"meta":303,"title":345,"noOfColumns":346,"mobileStyles":347,"mobileWrapper":349},"col",[305],"custom-code-iN4rMa20s0",{"borders":307,"borderRadius":308,"radiusEdge":309},{"value":18},{"value":20},{"value":22},{"boxShadow":311,"paddingLeft":312,"paddingRight":313,"paddingTop":314,"paddingBottom":315,"backgroundColor":316,"background":317,"backdropFilter":318,"width":319,"borderColor":320,"borderWidth":321,"borderStyle":322},{"value":22},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"value":36},{"value":22},{"value":22},{"value":215,"unit":216},{"value":40},{"value":42,"unit":26},{"value":44},{"visibility":324,"bgImage":326,"columnLayout":328,"justifyContentColumnLayout":330,"alignContentColumnLayout":332,"forceColumnLayoutForMobile":334,"customClass":335,"elementVersion":337},{"value":325},{"hideDesktop":50,"hideMobile":50},{"value":327},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},{"value":329},"column",{"value":331},"center",{"value":333},"inherit",{"value":57},{"value":336},[],{"value":338},2,{"marginLeft":340,"marginRight":341,"marginTop":342,"marginBottom":343},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},{"unit":26,"value":27},"c-column","1st Column",1,{"paddingRight":348},{"unit":26,"value":27},{"marginLeft":350,"marginRight":351},{"unit":26,"value":27},{"unit":26,"value":27},{"extra":353,"id":305,"meta":362,"tagName":363,"class":364},{"visibility":354,"customCode":356,"customClass":359,"nodeId":361},{"value":355},{"hideMobile":54,"hideDesktop":54},{"value":357},{"rawCustomCode":358},"\u003C!DOCTYPE html>\n\u003Chtml lang=\"en\">\n\u003Chead>\n    \u003Cmeta charset=\"UTF-8\">\n    \u003Cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    \u003Ctitle>Portfolio - Ayan Imran | Professional Website Designer\u003C/title>\n    \u003Clink rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css\">\n    \u003Cstyle>\n        /* Reset and Base Styles */\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;\n            line-height: 1.6;\n            color: #E5E7EB;\n            overflow-x: hidden;\n            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);\n            transition: all 0.3s ease;\n        }\n\n        .light-mode {\n            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);\n            color: #1e293b;\n        }\n\n        /* Global Container */\n        .container {\n            max-width: 1400px;\n            margin: 0 auto;\n            width: 100%;\n            padding: 0 20px;\n        }\n\n        /* Navigation - Fixed Alignment */\n        .nav {\n            position: fixed;\n            top: 0;\n            width: 100%;\n            background: rgba(15, 23, 42, 0.95);\n            backdrop-filter: blur(20px);\n            z-index: 1000;\n            padding: 1.2rem 0;\n            border-bottom: 1px solid rgba(99, 102, 241, 0.3);\n        }\n\n        .light-mode .nav {\n            background: rgba(248, 250, 252, 0.95);\n            border-bottom: 1px solid rgba(99, 102, 241, 0.3);\n        }\n\n        .nav-container {\n            max-width: 1400px;\n            margin: 0 auto;\n            padding: 0 20px;\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n        }\n\n        .logo {\n            font-size: 2rem;\n            font-weight: bold;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            background-size: 200% 200%;\n            animation: gradientShift 3s ease infinite;\n        }\n\n        @keyframes gradientShift {\n            0%, 100% { background-position: 0% 50%; }\n            50% { background-position: 100% 50%; }\n        }\n\n        .nav-links {\n            display: flex;\n            gap: 3rem;\n            align-items: center;\n        }\n\n        .nav-links a {\n            text-decoration: none;\n            color: #E5E7EB;\n            font-weight: 600;\n            transition: all 0.3s ease;\n            position: relative;\n            font-size: 1.1rem;\n        }\n\n        .light-mode .nav-links a {\n            color: #475569;\n        }\n\n        .nav-links a:hover {\n            color: #6366f1;\n        }\n\n        .nav-links a::after {\n            content: '';\n            position: absolute;\n            bottom: -8px;\n            left: 0;\n            width: 0;\n            height: 3px;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            transition: width 0.3s ease;\n            border-radius: 2px;\n        }\n\n        .nav-links a:hover::after {\n            width: 100%;\n        }\n\n        .theme-toggle {\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            border: none;\n            cursor: pointer;\n            width: 50px;\n            height: 50px;\n            border-radius: 50%;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-size: 1.2rem;\n            transition: all 0.3s ease;\n            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);\n        }\n\n        .theme-toggle:hover {\n            transform: scale(1.1);\n            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);\n        }\n\n        /* Hero Section */\n        .hero {\n            min-height: 100vh;\n            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            position: relative;\n            overflow: hidden;\n        }\n\n        .light-mode .hero {\n            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%);\n        }\n\n        .hero-content {\n            text-align: center;\n            max-width: 1400px;\n            margin: 0 auto;\n            padding: 2rem 20px;\n            position: relative;\n            z-index: 2;\n        }\n\n        .welcome-badge {\n            display: inline-flex;\n            align-items: center;\n            gap: 1rem;\n            background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(139, 92, 246, 0.2));\n            border: 2px solid rgba(99, 102, 241, 0.3);\n            padding: 1rem 2rem;\n            border-radius: 50px;\n            margin-bottom: 3rem;\n            color: #6366f1;\n            font-weight: 700;\n            font-size: 1.2rem;\n            backdrop-filter: blur(10px);\n        }\n\n        .light-mode .welcome-badge {\n            color: #6366f1;\n            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1));\n        }\n\n        .hero h1 {\n            font-size: 5rem;\n            font-weight: bold;\n            margin-bottom: 1.5rem;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            background-size: 200% 200%;\n            animation: gradientShift 3s ease infinite;\n        }\n\n        .hero h2 {\n            font-size: 2.5rem;\n            color: #94a3b8;\n            margin-bottom: 2.5rem;\n            font-weight: 400;\n        }\n\n        .light-mode .hero h2 {\n            color: #64748b;\n        }\n\n        .hero p {\n            font-size: 1.4rem;\n            color: #cbd5e1;\n            margin-bottom: 4rem;\n            line-height: 1.8;\n            max-width: 800px;\n            margin-left: auto;\n            margin-right: auto;\n        }\n\n        .light-mode .hero p {\n            color: #475569;\n        }\n\n        .hero-buttons {\n            display: flex;\n            gap: 2rem;\n            justify-content: center;\n            flex-wrap: wrap;\n        }\n\n        .btn-primary {\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            color: white;\n            padding: 1.5rem 3rem;\n            border: none;\n            border-radius: 50px;\n            font-weight: 700;\n            text-decoration: none;\n            display: inline-flex;\n            align-items: center;\n            gap: 1rem;\n            transition: all 0.3s ease;\n            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);\n            font-size: 1.2rem;\n        }\n\n        .btn-primary:hover {\n            transform: translateY(-5px);\n            box-shadow: 0 15px 35px rgba(99, 102, 241, 0.4);\n            gap: 1.5rem;\n        }\n\n        .btn-secondary {\n            background: transparent;\n            color: #6366f1;\n            padding: 1.5rem 3rem;\n            border: 3px solid #6366f1;\n            border-radius: 50px;\n            font-weight: 700;\n            text-decoration: none;\n            display: inline-flex;\n            align-items: center;\n            gap: 1rem;\n            transition: all 0.3s ease;\n            font-size: 1.2rem;\n        }\n\n        .light-mode .btn-secondary {\n            color: #6366f1;\n            border-color: #6366f1;\n        }\n\n        .btn-secondary:hover {\n            background: #6366f1;\n            color: white;\n            transform: translateY(-5px);\n            box-shadow: 0 15px 35px rgba(99, 102, 241, 0.3);\n        }\n\n        /* WhatsApp Button */\n        .whatsapp-button {\n            position: fixed;\n            bottom: 30px;\n            right: 30px;\n            width: 70px;\n            height: 70px;\n            background: #25D366;\n            border-radius: 50%;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-size: 2rem;\n            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);\n            z-index: 1000;\n            transition: all 0.3s ease;\n            text-decoration: none;\n        }\n\n        .whatsapp-button:hover {\n            transform: scale(1.1);\n            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.6);\n        }\n\n        /* Enhanced Graphics - Floating Elements */\n        .floating-elements {\n            position: absolute;\n            top: 0;\n            left: 0;\n            width: 100%;\n            height: 100%;\n            pointer-events: none;\n            overflow: hidden;\n        }\n\n        .floating-element {\n            position: absolute;\n            background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.15));\n            border-radius: 50%;\n            animation: float 8s ease-in-out infinite;\n            filter: blur(1px);\n        }\n\n        .floating-element:nth-child(1) {\n            width: 120px;\n            height: 120px;\n            top: 15%;\n            left: 8%;\n            animation-delay: 0s;\n        }\n\n        .floating-element:nth-child(2) {\n            width: 180px;\n            height: 180px;\n            top: 65%;\n            right: 8%;\n            animation-delay: 2s;\n        }\n\n        .floating-element:nth-child(3) {\n            width: 100px;\n            height: 100px;\n            bottom: 15%;\n            left: 15%;\n            animation-delay: 4s;\n        }\n\n        .floating-element:nth-child(4) {\n            width: 160px;\n            height: 160px;\n            top: 25%;\n            right: 12%;\n            animation-delay: 6s;\n        }\n\n        @keyframes float {\n            0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }\n            50% { transform: translateY(-30px) rotate(180deg) scale(1.1); }\n        }\n\n        /* Falling Letters Animation */\n        .falling-letters {\n            position: fixed;\n            top: 0;\n            left: 0;\n            width: 100%;\n            height: 100%;\n            pointer-events: none;\n            z-index: 1;\n        }\n\n        .falling-letter {\n            position: absolute;\n            font-size: 1.8rem;\n            font-weight: bold;\n            color: rgba(99, 102, 241, 0.25);\n            animation: fall linear infinite;\n            font-family: 'Courier New', monospace;\n            text-shadow: 0 0 10px rgba(99, 102, 241, 0.3);\n        }\n\n        @keyframes fall {\n            0% {\n                transform: translateY(-100px) rotate(0deg);\n                opacity: 0;\n            }\n            10% {\n                opacity: 1;\n            }\n            90% {\n                opacity: 1;\n            }\n            100% {\n                transform: translateY(100vh) rotate(360deg);\n                opacity: 0;\n            }\n        }\n\n        /* Sections with Maximum Width */\n        .section {\n            padding: 8rem 20px;\n            width: 100%;\n        }\n\n        .section-dark {\n            background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%);\n        }\n\n        .light-mode .section-dark {\n            background: linear-gradient(135deg, #e2e8f0 0%, #f1f5f9 50%, #f8fafc 100%);\n        }\n\n        .section-title {\n            text-align: center;\n            font-size: 4rem;\n            font-weight: bold;\n            margin-bottom: 2rem;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6, #ec4899);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            background-size: 200% 200%;\n            animation: gradientShift 3s ease infinite;\n        }\n\n        .section-subtitle {\n            text-align: center;\n            font-size: 1.4rem;\n            color: #94a3b8;\n            margin-bottom: 5rem;\n            max-width: 900px;\n            margin-left: auto;\n            margin-right: auto;\n            line-height: 1.8;\n        }\n\n        .light-mode .section-subtitle {\n            color: #64748b;\n        }\n\n        /* Projects Grid - Maximum Width */\n        .projects-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));\n            gap: 3rem;\n            margin-top: 5rem;\n            width: 100%;\n        }\n\n        .project-card {\n            background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(51, 65, 85, 0.9));\n            border-radius: 25px;\n            overflow: hidden;\n            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);\n            transition: all 0.4s ease;\n            border: 2px solid rgba(99, 102, 241, 0.2);\n            backdrop-filter: blur(10px);\n        }\n\n        .light-mode .project-card {\n            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(248, 250, 252, 0.95));\n            border: 2px solid rgba(99, 102, 241, 0.2);\n            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);\n        }\n\n        .project-card:hover {\n            transform: translateY(-15px) scale(1.02);\n            box-shadow: 0 30px 60px rgba(99, 102, 241, 0.3);\n            border-color: #6366f1;\n        }\n\n        .project-image {\n            width: 100%;\n            height: 250px;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-size: 1.8rem;\n            font-weight: bold;\n            position: relative;\n            overflow: hidden;\n        }\n\n        .project-image::before {\n            content: '';\n            position: absolute;\n            top: 0;\n            left: 0;\n            right: 0;\n            bottom: 0;\n            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.2), transparent);\n            transform: translateX(-100%);\n            transition: transform 0.8s;\n        }\n\n        .project-card:hover .project-image::before {\n            transform: translateX(100%);\n        }\n\n        .project-content {\n            padding: 2.5rem;\n        }\n\n        .project-category {\n            display: inline-block;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            color: white;\n            padding: 0.8rem 1.5rem;\n            border-radius: 50px;\n            font-size: 1rem;\n            font-weight: 700;\n            margin-bottom: 1.5rem;\n            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);\n        }\n\n        .project-title {\n            font-size: 1.8rem;\n            font-weight: bold;\n            margin-bottom: 1rem;\n            color: #f8fafc;\n        }\n\n        .light-mode .project-title {\n            color: #1e293b;\n        }\n\n        .project-description {\n            color: #cbd5e1;\n            margin-bottom: 2rem;\n            line-height: 1.7;\n            font-size: 1.1rem;\n        }\n\n        .light-mode .project-description {\n            color: #64748b;\n        }\n\n        .project-link {\n            color: #93c5fd;\n            text-decoration: none;\n            font-weight: 700;\n            display: inline-flex;\n            align-items: center;\n            gap: 1rem;\n            transition: all 0.3s ease;\n            font-size: 1.1rem;\n        }\n\n        .light-mode .project-link {\n            color: #6366f1;\n        }\n\n        .project-link:hover {\n            gap: 1.5rem;\n            color: #6366f1;\n        }\n\n        /* About Section - Improved Color Scheme */\n        .about-section {\n            background: linear-gradient(135deg, #1a2238 0%, #2d3748 50%, #4a5568 100%);\n            position: relative;\n            overflow: hidden;\n        }\n\n        .light-mode .about-section {\n            background: linear-gradient(135deg, #f0f4f8 0%, #e2e8f0 50%, #d1d9e6 100%);\n        }\n\n        .about-grid {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 6rem;\n            align-items: center;\n            width: 100%;\n        }\n\n        .about-image {\n            position: relative;\n        }\n\n        .profile-image {\n            width: 100%;\n            border-radius: 25px;\n            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);\n            border: 3px solid rgba(99, 102, 241, 0.3);\n            transition: all 0.3s ease;\n        }\n\n        .about-image:hover .profile-image {\n            transform: scale(1.05);\n            border-color: #6366f1;\n        }\n\n        .about-content {\n            position: relative;\n            z-index: 2;\n        }\n\n        .about-text {\n            color: #e2e8f0;\n            margin-bottom: 3rem;\n            line-height: 1.8;\n            font-size: 1.2rem;\n            background: rgba(30, 41, 59, 0.5);\n            padding: 2rem;\n            border-radius: 20px;\n            border-left: 4px solid #6366f1;\n            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);\n        }\n\n        .light-mode .about-text {\n            color: #4a5568;\n            background: rgba(255, 255, 255, 0.7);\n            border-left: 4px solid #6366f1;\n        }\n\n        .skills-grid {\n            display: grid;\n            gap: 2.5rem;\n        }\n\n        .skill-item {\n            display: flex;\n            align-items: center;\n            gap: 2rem;\n            padding: 1.5rem;\n            background: linear-gradient(135deg, rgba(30, 41, 59, 0.7), rgba(51, 65, 85, 0.7));\n            border-radius: 15px;\n            transition: all 0.3s ease;\n            border: 1px solid rgba(99, 102, 241, 0.2);\n        }\n\n        .light-mode .skill-item {\n            background: linear-gradient(135deg, rgba(255, 255, 255, 0.8), rgba(248, 250, 252, 0.8));\n            border: 1px solid rgba(99, 102, 241, 0.2);\n        }\n\n        .skill-item:hover {\n            transform: translateX(10px);\n            border-color: #6366f1;\n            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.2);\n        }\n\n        .skill-icon {\n            width: 70px;\n            height: 70px;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            border-radius: 20px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-size: 1.8rem;\n            transition: all 0.3s ease;\n            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);\n        }\n\n        .skill-item:hover .skill-icon {\n            transform: scale(1.1) rotate(5deg);\n        }\n\n        .skill-content {\n            flex: 1;\n        }\n\n        .skill-header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            margin-bottom: 1rem;\n        }\n\n        .skill-name {\n            font-weight: 700;\n            color: #f8fafc;\n            font-size: 1.3rem;\n        }\n\n        .light-mode .skill-name {\n            color: #1e293b;\n        }\n\n        .skill-percentage {\n            color: #93c5fd;\n            font-weight: bold;\n            font-size: 1.3rem;\n        }\n\n        .light-mode .skill-percentage {\n            color: #6366f1;\n        }\n\n        .skill-bar {\n            width: 100%;\n            height: 12px;\n            background: rgba(30, 41, 59, 0.6);\n            border-radius: 6px;\n            overflow: hidden;\n        }\n\n        .light-mode .skill-bar {\n            background: rgba(203, 213, 225, 0.6);\n        }\n\n        .skill-progress {\n            height: 100%;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            border-radius: 6px;\n            animation: fillBar 2s ease-in-out;\n            position: relative;\n        }\n\n        .skill-progress::after {\n            content: '';\n            position: absolute;\n            top: 0;\n            left: 0;\n            right: 0;\n            bottom: 0;\n            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);\n            animation: shimmer 2s infinite;\n        }\n\n        @keyframes fillBar {\n            from { width: 0%; }\n        }\n\n        @keyframes shimmer {\n            0% { transform: translateX(-100%); }\n            100% { transform: translateX(100%); }\n        }\n\n        /* Contact Section - FIXED FOR MOBILE */\n        .contact-grid {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 6rem;\n            width: 100%;\n        }\n\n        .contact-info {\n            display: flex;\n            flex-direction: column;\n            gap: 3rem;\n            width: 100%;\n        }\n\n        /* FIXED: Contact items width issue */\n        .contact-item {\n            display: flex;\n            align-items: center;\n            gap: 2rem;\n            padding: 2rem;\n            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(51, 65, 85, 0.8));\n            border-radius: 20px;\n            transition: all 0.3s ease;\n            border: 2px solid rgba(99, 102, 241, 0.2);\n            backdrop-filter: blur(10px);\n            width: 100%;\n            max-width: 100%;\n            box-sizing: border-box;\n        }\n\n        .light-mode .contact-item {\n            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(248, 250, 252, 0.9));\n            border: 2px solid rgba(99, 102, 241, 0.2);\n        }\n\n        .contact-item:hover {\n            transform: translateX(15px);\n            border-color: #6366f1;\n            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2);\n        }\n\n        .contact-icon {\n            width: 70px;\n            height: 70px;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            border-radius: 20px;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-size: 1.8rem;\n            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);\n            flex-shrink: 0;\n        }\n\n        .contact-details {\n            flex: 1;\n            min-width: 0; /* Prevents text overflow */\n        }\n\n        .contact-details h3 {\n            font-weight: 700;\n            margin-bottom: 0.8rem;\n            color: #f8fafc;\n            font-size: 1.4rem;\n            word-wrap: break-word;\n        }\n\n        .light-mode .contact-details h3 {\n            color: #1e293b;\n        }\n\n        .contact-details a, .contact-details p {\n            color: #cbd5e1;\n            text-decoration: none;\n            transition: all 0.3s ease;\n            font-size: 1.2rem;\n            word-wrap: break-word;\n            overflow-wrap: break-word;\n        }\n\n        .light-mode .contact-details a, .light-mode .contact-details p {\n            color: #64748b;\n        }\n\n        .contact-details a:hover {\n            color: #6366f1;\n        }\n\n        .contact-form {\n            display: flex;\n            flex-direction: column;\n            gap: 2.5rem;\n            width: 100%;\n        }\n\n        .form-group {\n            display: flex;\n            flex-direction: column;\n            gap: 1rem;\n            width: 100%;\n        }\n\n        .form-label {\n            font-weight: 700;\n            color: #f8fafc;\n            font-size: 1.2rem;\n        }\n\n        .light-mode .form-label {\n            color: #1e293b;\n        }\n\n        .form-input, .form-textarea {\n            padding: 1.5rem;\n            border: 2px solid rgba(99, 102, 241, 0.3);\n            border-radius: 15px;\n            font-size: 1.1rem;\n            transition: all 0.3s ease;\n            background: rgba(30, 41, 59, 0.6);\n            color: #f8fafc;\n            backdrop-filter: blur(10px);\n            width: 100%;\n            max-width: 100%;\n            box-sizing: border-box;\n        }\n\n        .light-mode .form-input, .light-mode .form-textarea {\n            border-color: rgba(99, 102, 241, 0.3);\n            background: rgba(255, 255, 255, 0.9);\n            color: #1e293b;\n        }\n\n        .form-input:focus, .form-textarea:focus {\n            outline: none;\n            border-color: #6366f1;\n            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);\n            background: rgba(30, 41, 59, 0.8);\n        }\n\n        .light-mode .form-input:focus, .light-mode .form-textarea:focus {\n            background: rgba(255, 255, 255, 0.95);\n        }\n\n        .form-textarea {\n            resize: vertical;\n            min-height: 160px;\n        }\n\n        .contact-form .btn-primary {\n            width: 100%;\n            max-width: 100%;\n            box-sizing: border-box;\n        }\n\n        /* Footer */\n        .footer {\n            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);\n            color: #cbd5e1;\n            text-align: center;\n            padding: 4rem 20px;\n            width: 100%;\n        }\n\n        .light-mode .footer {\n            background: linear-gradient(135deg, #e2e8f0 0%, #f1f5f9 100%);\n            color: #64748b;\n        }\n\n        .footer-content {\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            gap: 1.5rem;\n            margin-bottom: 1.5rem;\n            font-size: 1.3rem;\n        }\n\n        .heart {\n            color: #6366f1;\n            animation: heartbeat 1.5s ease-in-out infinite;\n        }\n\n        @keyframes heartbeat {\n            0%, 100% { transform: scale(1); }\n            50% { transform: scale(1.3); }\n        }\n\n        /* Mobile Menu */\n        .mobile-menu-btn {\n            display: none;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            border: none;\n            width: 50px;\n            height: 50px;\n            border-radius: 50%;\n            color: white;\n            font-size: 1.3rem;\n            cursor: pointer;\n            transition: all 0.3s ease;\n        }\n\n        .mobile-menu-btn:hover {\n            transform: scale(1.1);\n        }\n\n        /* Additional Elements for Enhanced Design */\n        .section-divider {\n            height: 1px;\n            background: linear-gradient(90deg, transparent, #6366f1, transparent);\n            margin: 4rem auto;\n            width: 80%;\n        }\n\n        .stats-section {\n            padding: 6rem 0;\n            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(51, 65, 85, 0.8));\n        }\n\n        .light-mode .stats-section {\n            background: linear-gradient(135deg, rgba(248, 250, 252, 0.8), rgba(226, 232, 240, 0.8));\n        }\n\n        .stats-grid {\n            display: grid;\n            grid-template-columns: repeat(4, 1fr);\n            gap: 3rem;\n            text-align: center;\n        }\n\n        .stat-item {\n            padding: 2rem;\n        }\n\n        .stat-number {\n            font-size: 4rem;\n            font-weight: bold;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            -webkit-background-clip: text;\n            -webkit-text-fill-color: transparent;\n            margin-bottom: 1rem;\n        }\n\n        .stat-label {\n            font-size: 1.3rem;\n            color: #94a3b8;\n        }\n\n        .light-mode .stat-label {\n            color: #64748b;\n        }\n\n        /* Testimonials Section */\n        .testimonials-section {\n            padding: 8rem 0;\n            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);\n        }\n\n        .light-mode .testimonials-section {\n            background: linear-gradient(135deg, #e2e8f0 0%, #f1f5f9 100%);\n        }\n\n        .testimonials-grid {\n            display: grid;\n            grid-template-columns: repeat(3, 1fr);\n            gap: 3rem;\n        }\n\n        .testimonial-card {\n            background: linear-gradient(135deg, rgba(30, 41, 59, 0.9), rgba(51, 65, 85, 0.9));\n            padding: 3rem;\n            border-radius: 20px;\n            border: 1px solid rgba(99, 102, 241, 0.2);\n            transition: all 0.3s ease;\n        }\n\n        .light-mode .testimonial-card {\n            background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(248, 250, 252, 0.9));\n            border: 1px solid rgba(99, 102, 241, 0.2);\n        }\n\n        .testimonial-card:hover {\n            transform: translateY(-10px);\n            border-color: #6366f1;\n            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.2);\n        }\n\n        .testimonial-text {\n            font-style: italic;\n            color: #cbd5e1;\n            margin-bottom: 2rem;\n            line-height: 1.7;\n            font-size: 1.1rem;\n        }\n\n        .light-mode .testimonial-text {\n            color: #64748b;\n        }\n\n        .testimonial-author {\n            display: flex;\n            align-items: center;\n            gap: 1.5rem;\n        }\n\n        .author-avatar {\n            width: 60px;\n            height: 60px;\n            border-radius: 50%;\n            background: linear-gradient(135deg, #6366f1, #8b5cf6);\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            color: white;\n            font-weight: bold;\n        }\n\n        .author-info h4 {\n            color: #f8fafc;\n            margin-bottom: 0.5rem;\n        }\n\n        .light-mode .author-info h4 {\n            color: #1e293b;\n        }\n\n        .author-info p {\n            color: #94a3b8;\n            font-size: 0.9rem;\n        }\n\n        .light-mode .author-info p {\n            color: #64748b;\n        }\n\n        /* Responsive Design - FIXED FOR MOBILE */\n        @media (max-width: 1200px) {\n            .nav-container,\n            .hero-content,\n            .section {\n                padding-left: 40px;\n                padding-right: 40px;\n            }\n            \n            .stats-grid {\n                grid-template-columns: repeat(2, 1fr);\n            }\n            \n            .testimonials-grid {\n                grid-template-columns: repeat(2, 1fr);\n            }\n        }\n\n        @media (max-width: 992px) {\n            .about-grid,\n            .contact-grid {\n                grid-template-columns: 1fr;\n                gap: 4rem;\n            }\n            \n            .about-image {\n                order: -1;\n            }\n        }\n\n        @media (max-width: 768px) {\n            .nav-container,\n            .hero-content,\n            .section {\n                padding-left: 20px;\n                padding-right: 20px;\n            }\n            \n            .hero h1 {\n                font-size: 3.5rem;\n            }\n            \n            .hero h2 {\n                font-size: 2rem;\n            }\n            \n            .section {\n                padding: 6rem 20px;\n            }\n            \n            .projects-grid {\n                grid-template-columns: 1fr;\n                gap: 2.5rem;\n            }\n            \n            .stats-grid,\n            .testimonials-grid {\n                grid-template-columns: 1fr;\n            }\n            \n            .nav-links {\n                display: none;\n            }\n            \n            .mobile-menu-btn {\n                display: flex;\n                align-items: center;\n                justify-content: center;\n            }\n            \n            .nav-links.active {\n                display: flex;\n                flex-direction: column;\n                position: absolute;\n                top: 100%;\n                left: 0;\n                width: 100%;\n                background: rgba(15, 23, 42, 0.98);\n                padding: 2.5rem;\n                gap: 2rem;\n                backdrop-filter: blur(20px);\n            }\n            \n            .light-mode .nav-links.active {\n                background: rgba(248, 250, 252, 0.98);\n            }\n\n            /* Mobile-specific form fixes */\n            .form-input, .form-textarea {\n                padding: 1.2rem;\n                font-size: 1rem;\n            }\n            \n            .contact-form .btn-primary {\n                padding: 1.2rem 2rem;\n                font-size: 1.1rem;\n            }\n            \n            /* FIXED: Contact items mobile layout */\n            .contact-item {\n                padding: 1.5rem;\n                gap: 1.5rem;\n                flex-direction: column;\n                text-align: center;\n            }\n            \n            .contact-icon {\n                width: 60px;\n                height: 60px;\n                font-size: 1.5rem;\n            }\n            \n            .contact-details {\n                width: 100%;\n            }\n            \n            .contact-details h3 {\n                font-size: 1.2rem;\n            }\n            \n            .contact-details a, .contact-details p {\n                font-size: 1rem;\n            }\n        }\n\n        @media (max-width: 480px) {\n            .hero h1 {\n                font-size: 2.8rem;\n            }\n            \n            .hero h2 {\n                font-size: 1.6rem;\n            }\n            \n            .section-title {\n                font-size: 3rem;\n            }\n            \n            .hero-buttons {\n                flex-direction: column;\n                align-items: center;\n            }\n            \n            .btn-primary, .btn-secondary {\n                width: 100%;\n                max-width: 280px;\n                justify-content: center;\n            }\n            \n            .whatsapp-button {\n                width: 60px;\n                height: 60px;\n                font-size: 1.7rem;\n                bottom: 20px;\n                right: 20px;\n            }\n            \n            /* Extra small screen fixes */\n            .contact-item {\n                padding: 1.2rem;\n                gap: 1.2rem;\n            }\n            \n            .contact-icon {\n                width: 50px;\n                height: 50px;\n                font-size: 1.3rem;\n            }\n        }\n    \u003C/style>\n\u003C/head>\n\u003Cbody>\n    \u003C!-- Navigation -->\n    \u003Cnav class=\"nav\">\n        \u003Cdiv class=\"nav-container\">\n            \u003Cdiv class=\"logo\">Portfolio\u003C/div>\n            \u003Cdiv class=\"nav-links\">\n                \u003Ca href=\"#home\">Home\u003C/a>\n                \u003Ca href=\"#projects\">Projects\u003C/a>\n                \u003Ca href=\"#about\">About\u003C/a>\n                \u003Ca href=\"#contact\">Contact\u003C/a>\n                \u003Cbutton class=\"theme-toggle\" id=\"themeToggle\">\n                    \u003Ci class=\"fas fa-sun\">\u003C/i>\n                \u003C/button>\n            \u003C/div>\n            \u003Cbutton class=\"mobile-menu-btn\" id=\"mobileMenuBtn\">\n                \u003Ci class=\"fas fa-bars\">\u003C/i>\n            \u003C/button>\n        \u003C/div>\n    \u003C/nav>\n\n    \u003C!-- Hero Section with Enhanced Graphics -->\n    \u003Csection class=\"hero\" id=\"home\">\n        \u003Cdiv class=\"hero-content\">\n            \u003Cdiv class=\"welcome-badge\">\n                \u003Ci class=\"fas fa-sparkle\">\u003C/i>\n                Welcome to my Portfolio\n            \u003C/div>\n            \u003Ch1>Ayan Imran\u003C/h1>\n            \u003Ch2>Professional Website Designer\u003C/h2>\n            \u003Cp>Crafting beautiful, interactive experiences that blend design and technology to create memorable digital products.\u003C/p>\n            \u003Cdiv class=\"hero-buttons\">\n                \u003Ca href=\"#projects\" class=\"btn-primary\">\n                    View My Work\n                    \u003Ci class=\"fas fa-arrow-right\">\u003C/i>\n                \u003C/a>\n                \u003Ca href=\"#contact\" class=\"btn-secondary\">\n                    Get in Touch\n                \u003C/a>\n            \u003C/div>\n        \u003C/div>\n        \n        \u003C!-- Enhanced Floating Graphics -->\n        \u003Cdiv class=\"floating-elements\">\n            \u003Cdiv class=\"floating-element\">\u003C/div>\n            \u003Cdiv class=\"floating-element\">\u003C/div>\n            \u003Cdiv class=\"floating-element\">\u003C/div>\n            \u003Cdiv class=\"floating-element\">\u003C/div>\n        \u003C/div>\n    \u003C/section>\n\n    \u003C!-- WhatsApp Button -->\n    \u003Ca href=\"https://wa.me/923210678800?text=Hi%20Ayan,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project\" target=\"_blank\" class=\"whatsapp-button\">\n        \u003Ci class=\"fab fa-whatsapp\">\u003C/i>\n    \u003C/a>\n\n    \u003C!-- Falling Letters -->\n    \u003Cdiv class=\"falling-letters\" id=\"fallingLetters\">\u003C/div>\n\n    \u003C!-- Stats Section -->\n    \u003Csection class=\"stats-section\">\n        \u003Cdiv class=\"container\">\n            \u003Cdiv class=\"stats-grid\">\n                \u003Cdiv class=\"stat-item\">\n                    \u003Cdiv class=\"stat-number\">50+\u003C/div>\n                    \u003Cdiv class=\"stat-label\">Projects Completed\u003C/div>\n                \u003C/div>\n                \u003Cdiv class=\"stat-item\">\n                    \u003Cdiv class=\"stat-number\">3+\u003C/div>\n                    \u003Cdiv class=\"stat-label\">Years Experience\u003C/div>\n                \u003C/div>\n                \u003Cdiv class=\"stat-item\">\n                    \u003Cdiv class=\"stat-number\">40+\u003C/div>\n                    \u003Cdiv class=\"stat-label\">Happy Clients\u003C/div>\n                \u003C/div>\n                \u003Cdiv class=\"stat-item\">\n                    \u003Cdiv class=\"stat-number\">15+\u003C/div>\n                    \u003Cdiv class=\"stat-label\">Awards Won\u003C/div>\n                \u003C/div>\n            \u003C/div>\n        \u003C/div>\n    \u003C/section>\n\n    \u003C!-- Projects Section with Updated Projects -->\n    \u003Csection class=\"section section-dark\" id=\"projects\">\n        \u003Cdiv class=\"container\">\n            \u003Ch2 class=\"section-title\">Featured Projects\u003C/h2>\n            \u003Cp class=\"section-subtitle\">A collection of my recent work showcasing web design, development, and digital solutions\u003C/p>\n            \n            \u003Cdiv class=\"projects-grid\">\n                \u003C!-- BrightPath Advisors -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #4f46e5, #7c3aed);\">\n                        \u003Ci class=\"fas fa-briefcase\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">Business Website\u003C/span>\n                        \u003Ch3 class=\"project-title\">BrightPath Advisors\u003C/h3>\n                        \u003Cp class=\"project-description\">Professional business advisory website with modern design and responsive layout for corporate services\u003C/p>\n                        \u003Ca href=\"https://ayanimran2245.wixsite.com/brightpath-advisors\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n\n                \u003C!-- PixelWave Studio -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #ec4899, #d946ef);\">\n                        \u003Ci class=\"fas fa-palette\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">Design Studio\u003C/span>\n                        \u003Ch3 class=\"project-title\">PixelWave Studio\u003C/h3>\n                        \u003Cp class=\"project-description\">Creative design studio website showcasing digital artwork and premium design services\u003C/p>\n                        \u003Ca href=\"https://ayanimran2245.wixsite.com/pixelwave-studio\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n\n                \u003C!-- Explore Tour -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #059669, #0d9488);\">\n                        \u003Ci class=\"fas fa-map-marked-alt\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">Travel & Tourism\u003C/span>\n                        \u003Ch3 class=\"project-title\">Explore Tour\u003C/h3>\n                        \u003Cp class=\"project-description\">Beautiful travel website for Northern area trips with booking functionality and stunning destination galleries\u003C/p>\n                        \u003Ca href=\"https://app.nextlevelhorsebusinesses.com/v2/preview/6skyiFU7Cu4clK61L55P\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n\n                \u003C!-- My Designs -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #dc2626, #ea580c);\">\n                        \u003Ci class=\"fas fa-couch\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">Interior Design\u003C/span>\n                        \u003Ch3 class=\"project-title\">My Designs\u003C/h3>\n                        \u003Cp class=\"project-description\">Premium interior design portfolio showcasing best interior designs with interactive room visualizations\u003C/p>\n                        \u003Ca href=\"https://app.nextlevelhorsebusinesses.com/v2/preview/dd0Fk32yF0eOsPWlBbIA\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n\n                \u003C!-- IT Consulting & Services -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #2563eb, #1d4ed8);\">\n                        \u003Ci class=\"fas fa-laptop-code\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">IT Services\u003C/span>\n                        \u003Ch3 class=\"project-title\">IT Consulting & Services\u003C/h3>\n                        \u003Cp class=\"project-description\">Professional IT services website with service catalog, client testimonials, and consultation booking\u003C/p>\n                        \u003Ca href=\"https://ayanimran2245.wixsite.com/digital-products-s-1\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n\n                \u003C!-- Anker Store -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #f59e0b, #d97706);\">\n                        \u003Ci class=\"fas fa-mobile-alt\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">E-commerce\u003C/span>\n                        \u003Ch3 class=\"project-title\">Anker Store\u003C/h3>\n                        \u003Cp class=\"project-description\">Modern e-commerce platform for all types of mobile accessories with secure payment and fast delivery\u003C/p>\n                        \u003Ca href=\"https://app.nextlevelhorsebusinesses.com/v2/preview/4x6LnsZ8s8newS3fhFjr\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n\n                \u003C!-- FreshMart Store -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #10b981, #047857);\">\n                        \u003Ci class=\"fas fa-shopping-basket\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">Grocery Store\u003C/span>\n                        \u003Ch3 class=\"project-title\">FreshMart Store\u003C/h3>\n                        \u003Cp class=\"project-description\">Online grocery store for purchasing fresh dairy products and vegetables with home delivery service\u003C/p>\n                        \u003Ca href=\"https://app.nextlevelhorsebusinesses.com/v2/preview/M8MdFP3SBYmYlE2cy0XA\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n\n                \u003C!-- Water Adventures Swim Camp -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #0ea5e9, #0369a1);\">\n                        \u003Ci class=\"fas fa-swimmer\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">Swimming School\u003C/span>\n                        \u003Ch3 class=\"project-title\">Water Adventures Swim Camp\u003C/h3>\n                        \u003Cp class=\"project-description\">Swimming school website with class schedules, instructor profiles, and online registration system\u003C/p>\n                        \u003Ca href=\"https://app.nextlevelhorsebusinesses.com/v2/preview/NWLsMnUoaR9wphWbqx4U\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n\n                \u003C!-- Rider's Haven -->\n                \u003Cdiv class=\"project-card\">\n                    \u003Cdiv class=\"project-image\" style=\"background: linear-gradient(135deg, #8b5cf6, #a855f7);\">\n                        \u003Ci class=\"fas fa-horse-head\">\u003C/i>\n                    \u003C/div>\n                    \u003Cdiv class=\"project-content\">\n                        \u003Cspan class=\"project-category\">Riding School\u003C/span>\n                        \u003Ch3 class=\"project-title\">Rider's Haven\u003C/h3>\n                        \u003Cp class=\"project-description\">Equestrian center website offering riding lessons with instructor profiles and class booking system\u003C/p>\n                        \u003Ca href=\"https://app.nextlevelhorsebusinesses.com/v2/preview/Qimq8eKpvpEXwEsueCpm\" target=\"_blank\" class=\"project-link\">\n                            Live Demo\n                            \u003Ci class=\"fas fa-external-link-alt\">\u003C/i>\n                        \u003C/a>\n                    \u003C/div>\n                \u003C/div>\n            \u003C/div>\n        \u003C/div>\n    \u003C/section>\n\n    \u003C!-- Testimonials Section -->\n    \u003Csection class=\"testimonials-section\">\n        \u003Cdiv class=\"container\">\n            \u003Ch2 class=\"section-title\">Client Testimonials\u003C/h2>\n            \u003Cp class=\"section-subtitle\">What my clients say about working with me\u003C/p>\n            \n            \u003Cdiv class=\"testimonials-grid\">\n                \u003Cdiv class=\"testimonial-card\">\n                    \u003Cp class=\"testimonial-text\">\"Ayan delivered an outstanding website that perfectly captured our brand vision. His attention to detail and technical expertise made the entire process smooth and efficient.\"\u003C/p>\n                    \u003Cdiv class=\"testimonial-author\">\n                        \u003Cdiv class=\"author-avatar\">JS\u003C/div>\n                        \u003Cdiv class=\"author-info\">\n                            \u003Ch4>John Smith\u003C/h4>\n                            \u003Cp>CEO, BrightPath Advisors\u003C/p>\n                        \u003C/div>\n                    \u003C/div>\n                \u003C/div>\n                \n                \u003Cdiv class=\"testimonial-card\">\n                    \u003Cp class=\"testimonial-text\">\"Working with Ayan was a game-changer for our business. He created a stunning e-commerce platform that significantly increased our online sales and customer engagement.\"\u003C/p>\n                    \u003Cdiv class=\"testimonial-author\">\n                        \u003Cdiv class=\"author-avatar\">SA\u003C/div>\n                        \u003Cdiv class=\"author-info\">\n                            \u003Ch4>Sarah Johnson\u003C/h4>\n                            \u003Cp>Founder, PixelWave Studio\u003C/p>\n                        \u003C/div>\n                    \u003C/div>\n                \u003C/div>\n                \n                \u003Cdiv class=\"testimonial-card\">\n                    \u003Cp class=\"testimonial-text\">\"Ayan's ability to understand our needs and translate them into a functional, beautiful website was impressive. His communication throughout the project was excellent.\"\u003C/p>\n                    \u003Cdiv class=\"testimonial-author\">\n                        \u003Cdiv class=\"author-avatar\">MR\u003C/div>\n                        \u003Cdiv class=\"author-info\">\n                            \u003Ch4>Michael Roberts\u003C/h4>\n                            \u003Cp>Director, Explore Tour\u003C/p>\n                        \u003C/div>\n                    \u003C/div>\n                \u003C/div>\n            \u003C/div>\n        \u003C/div>\n    \u003C/section>\n\n    \u003C!-- About Section -->\n    \u003Csection class=\"section about-section\" id=\"about\">\n        \u003Cdiv class=\"container\">\n            \u003Cdiv class=\"about-grid\">\n              \u003Cdiv class=\"about-image\">\n    \u003Cimg src=\"https://i.postimg.cc/HLDQrkY9/3.jpg\" alt=\"Ayan Imran\" class=\"profile-image\">\n\u003C/div>\n                \u003Cdiv class=\"about-content\">\n                    \u003Ch2 class=\"section-title\">About Me\u003C/h2>\n                    \u003Cdiv class=\"about-text\">\n                        I'm Ayan Imran, a passionate website designer and developer based in Lahore, Pakistan. \n                        With expertise in modern web technologies and design principles, I create digital \n                        experiences that are not only visually stunning but also highly functional and user-friendly.\n                        I specialize in creating responsive websites, web applications, and e-commerce solutions \n                        that drive business growth and enhance user engagement.\n                    \u003C/div>\n                    \n                    \u003Cdiv class=\"skills-grid\">\n                        \u003Cdiv class=\"skill-item\">\n                            \u003Cdiv class=\"skill-icon\">\n                                \u003Ci class=\"fas fa-palette\">\u003C/i>\n                            \u003C/div>\n                            \u003Cdiv class=\"skill-content\">\n                                \u003Cdiv class=\"skill-header\">\n                                    \u003Cspan class=\"skill-name\">Web Design\u003C/span>\n                                    \u003Cspan class=\"skill-percentage\">95%\u003C/span>\n                                \u003C/div>\n                                \u003Cdiv class=\"skill-bar\">\n                                    \u003Cdiv class=\"skill-progress\" style=\"width: 95%\">\u003C/div>\n                                \u003C/div>\n                            \u003C/div>\n                        \u003C/div>\n                        \n                        \u003Cdiv class=\"skill-item\">\n                            \u003Cdiv class=\"skill-icon\">\n                                \u003Ci class=\"fas fa-code\">\u003C/i>\n                            \u003C/div>\n                            \u003Cdiv class=\"skill-content\">\n                                \u003Cdiv class=\"skill-header\">\n                                    \u003Cspan class=\"skill-name\">Frontend Development\u003C/span>\n                                    \u003Cspan class=\"skill-percentage\">90%\u003C/span>\n                                \u003C/div>\n                                \u003Cdiv class=\"skill-bar\">\n                                    \u003Cdiv class=\"skill-progress\" style=\"width: 90%\">\u003C/div>\n                                \u003C/div>\n                            \u003C/div>\n                        \u003C/div>\n                        \n                        \u003Cdiv class=\"skill-item\">\n                            \u003Cdiv class=\"skill-icon\">\n                                \u003Ci class=\"fas fa-mobile-alt\">\u003C/i>\n                            \u003C/div>\n                            \u003Cdiv class=\"skill-content\">\n                                \u003Cdiv class=\"skill-header\">\n                                    \u003Cspan class=\"skill-name\">Responsive Design\u003C/span>\n                                    \u003Cspan class=\"skill-percentage\">92%\u003C/span>\n                                \u003C/div>\n                                \u003Cdiv class=\"skill-bar\">\n                                    \u003Cdiv class=\"skill-progress\" style=\"width: 92%\">\u003C/div>\n                                \u003C/div>\n                            \u003C/div>\n                        \u003C/div>\n\n                        \u003Cdiv class=\"skill-item\">\n                            \u003Cdiv class=\"skill-icon\">\n                                \u003Ci class=\"fas fa-bolt\">\u003C/i>\n                            \u003C/div>\n                            \u003Cdiv class=\"skill-content\">\n                                \u003Cdiv class=\"skill-header\">\n                                    \u003Cspan class=\"skill-name\">Performance Optimization\u003C/span>\n                                    \u003Cspan class=\"skill-percentage\">88%\u003C/span>\n                                \u003C/div>\n                                \u003Cdiv class=\"skill-bar\">\n                                    \u003Cdiv class=\"skill-progress\" style=\"width: 88%\">\u003C/div>\n                                \u003C/div>\n                            \u003C/div>\n                        \u003C/div>\n                    \u003C/div>\n                \u003C/div>\n            \u003C/div>\n        \u003C/div>\n    \u003C/section>\n\n    \u003C!-- Contact Section -->\n    \u003Csection class=\"section section-dark\" id=\"contact\">\n        \u003Cdiv class=\"container\">\n            \u003Ch2 class=\"section-title\">Get In Touch\u003C/h2>\n            \u003Cp class=\"section-subtitle\">Ready to start your project? Let's discuss your ideas and create something amazing together.\u003C/p>\n            \n            \u003Cdiv class=\"contact-grid\">\n                \u003Cdiv class=\"contact-info\">\n                    \u003Cdiv class=\"contact-item\">\n                        \u003Cdiv class=\"contact-icon\">\n                            \u003Ci class=\"fas fa-envelope\">\u003C/i>\n                        \u003C/div>\n                        \u003Cdiv class=\"contact-details\">\n                            \u003Ch3>Email\u003C/h3>\n                            \u003Ca href=\"mailto:ayan.imran.2245@gmail.com\">ayan.imran.2245@gmail.com\u003C/a>\n                        \u003C/div>\n                    \u003C/div>\n                    \n                    \u003Cdiv class=\"contact-item\">\n                        \u003Cdiv class=\"contact-icon\">\n                            \u003Ci class=\"fas fa-phone\">\u003C/i>\n                        \u003C/div>\n                        \u003Cdiv class=\"contact-details\">\n                            \u003Ch3>Phone\u003C/h3>\n                            \u003Ca href=\"tel:+923210678800\">+92 321 0678800\u003C/a>\n                        \u003C/div>\n                    \u003C/div>\n                    \n                    \u003Cdiv class=\"contact-item\">\n                        \u003Cdiv class=\"contact-icon\">\n                            \u003Ci class=\"fas fa-map-marker-alt\">\u003C/i>\n                        \u003C/div>\n                        \u003Cdiv class=\"contact-details\">\n                            \u003Ch3>Location\u003C/h3>\n                            \u003Cp>Lahore, Pakistan\u003C/p>\n                        \u003C/div>\n                    \u003C/div>\n                \u003C/div>\n                \n                \u003Cform class=\"contact-form\" action=\"https://formsubmit.co/ayan.imran.2245@gmail.com\" method=\"POST\">\n                    \u003Cinput type=\"hidden\" name=\"_captcha\" value=\"false\">\n                    \u003Cinput type=\"hidden\" name=\"_subject\" value=\"New Portfolio Message from Ayan Imran's Portfolio\">\n                    \n                    \u003Cdiv class=\"form-group\">\n                        \u003Clabel class=\"form-label\" for=\"name\">Full Name\u003C/label>\n                        \u003Cinput type=\"text\" id=\"name\" name=\"name\" class=\"form-input\" placeholder=\"Your full name\" required>\n                    \u003C/div>\n                    \n                    \u003Cdiv class=\"form-group\">\n                        \u003Clabel class=\"form-label\" for=\"email\">Email Address\u003C/label>\n                        \u003Cinput type=\"email\" id=\"email\" name=\"email\" class=\"form-input\" placeholder=\"your.email@example.com\" required>\n                    \u003C/div>\n                    \n                    \u003Cdiv class=\"form-group\">\n                        \u003Clabel class=\"form-label\" for=\"message\">Message\u003C/label>\n                        \u003Ctextarea id=\"message\" name=\"message\" class=\"form-textarea\" placeholder=\"Tell me about your project...\" required>\u003C/textarea>\n                    \u003C/div>\n                    \n                    \u003Cbutton type=\"submit\" class=\"btn-primary\">\n                        Send Message\n                        \u003Ci class=\"fas fa-paper-plane\">\u003C/i>\n                    \u003C/button>\n                \u003C/form>\n            \u003C/div>\n        \u003C/div>\n    \u003C/section>\n\n    \u003C!-- Footer -->\n    \u003Cfooter class=\"footer\">\n        \u003Cdiv class=\"footer-content\">\n            \u003Cspan>Made with\u003C/span>\n            \u003Cspan class=\"heart\">\u003Ci class=\"fas fa-heart\">\u003C/i>\u003C/span>\n            \u003Cspan>by Ayan Imran\u003C/span>\n        \u003C/div>\n        \u003Cp>© 2024 All rights reserved. Crafted with modern web technologies.\u003C/p>\n    \u003C/footer>\n\n    \u003Cscript>\n        // Theme Toggle\n        const themeToggle = document.getElementById('themeToggle');\n        const themeIcon = themeToggle.querySelector('i');\n        \n        themeToggle.addEventListener('click', () => {\n            document.body.classList.toggle('light-mode');\n            if (document.body.classList.contains('light-mode')) {\n                themeIcon.className = 'fas fa-moon';\n                localStorage.setItem('theme', 'light');\n            } else {\n                themeIcon.className = 'fas fa-sun';\n                localStorage.setItem('theme', 'dark');\n            }\n        });\n\n        // Load saved theme\n        const savedTheme = localStorage.getItem('theme');\n        if (savedTheme === 'light') {\n            document.body.classList.add('light-mode');\n            themeIcon.className = 'fas fa-moon';\n        }\n\n        // Falling Letters Animation\n        function createFallingLetters() {\n            const container = document.getElementById('fallingLetters');\n            const chars = 'PORTFOLIOAYANIMRANWEBDESIGNERREACTNEXTJSTYPESCRIPT';\n            \n            for (let i = 0; i \u003C 35; i++) {\n                const letter = document.createElement('div');\n                letter.className = 'falling-letter';\n                letter.textContent = chars[Math.floor(Math.random() * chars.length)];\n                letter.style.left = Math.random() * 100 + 'vw';\n                letter.style.animationDuration = (5 + Math.random() * 8) + 's';\n                letter.style.animationDelay = (Math.random() * 5) + 's';\n                letter.style.fontSize = (Math.random() * 12 + 16) + 'px';\n                container.appendChild(letter);\n            }\n        }\n\n        createFallingLetters();\n\n        // Mobile Menu\n        const mobileMenuBtn = document.getElementById('mobileMenuBtn');\n        const navLinks = document.querySelector('.nav-links');\n\n        mobileMenuBtn.addEventListener('click', () => {\n            navLinks.classList.toggle('active');\n            mobileMenuBtn.querySelector('i').className = \n                navLinks.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';\n        });\n\n        // Smooth scrolling for navigation links\n        document.querySelectorAll('a[href^=\"#\"]').forEach(anchor => {\n            anchor.addEventListener('click', function (e) {\n                e.preventDefault();\n                const target = document.querySelector(this.getAttribute('href'));\n                if (target) {\n                    target.scrollIntoView({\n                        behavior: 'smooth',\n                        block: 'start'\n                    });\n                    // Close mobile menu if open\n                    navLinks.classList.remove('active');\n                    mobileMenuBtn.querySelector('i').className = 'fas fa-bars';\n                }\n            });\n        });\n\n        // Add scroll animation to elements\n        const observerOptions = {\n            threshold: 0.1,\n            rootMargin: '0px 0px -50px 0px'\n        };\n\n        const observer = new IntersectionObserver((entries) => {\n            entries.forEach(entry => {\n                if (entry.isIntersecting) {\n                    entry.target.style.opacity = '1';\n                    entry.target.style.transform = 'translateY(0)';\n                }\n            });\n        }, observerOptions);\n\n        // Observe all project cards and skill items\n        document.querySelectorAll('.project-card, .skill-item, .contact-item, .stat-item, .testimonial-card').forEach(el => {\n            el.style.opacity = '0';\n            el.style.transform = 'translateY(30px)';\n            el.style.transition = 'all 0.6s ease';\n            observer.observe(el);\n        });\n    \u003C/script>\n\u003C/body>\n\u003C/html>",{"value":360},[],"ccustom-code-iN4rMa20s0","custom-code","c-custom-code",{},[],"https://fonts.googleapis.com/css?family=Inter:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap",[],{"title":54,"description":54,"author":54,"imageUrl":54,"isPreviewUrl":57},"5X6ZpNptKWu7IZ7eVe0D","home","WnNRBdGdwbeN21GvKU84",[373],{"id":374,"elements":375,"activeElementId":374},"hl_main_popup-3HNNAVDm4i",[376],{"extra":377,"class":393,"styles":399,"wrapper":415,"customCss":416,"id":374,"child":417,"meta":418,"title":419,"tag":54},{"bgImage":378,"overlayColor":380,"left":382,"popupDisabled":384,"minWidth":385,"popupHide":387,"showPopupOnMouseOut":388,"customClass":390,"position":392},{"value":379},{"mediaType":53,"url":54,"opacity":55,"options":56,"svgCode":54,"videoUrl":54,"videoThumbnail":54,"videoLoop":57},{"value":381},"var(--overlay)",{"value":383,"unit":216},50,{"value":50},{"value":386},"medium-page",{"value":50},{"value":389,"delay":346},"exit",{"value":391},[],{"value":331},{"borders":394,"borderRadius":396,"radiusEdge":398},{"value":395},"borderFull",{"value":397},"radius2",{"value":22},{"boxShadow":400,"paddingTop":401,"paddingBottom":402,"paddingLeft":403,"paddingRight":404,"marginTop":405,"borderColor":406,"borderWidth":408,"borderStyle":410,"backgroundColor":411,"width":413},{"value":22},{"unit":26,"value":68},{"unit":26,"value":68},{"unit":26,"value":68},{"value":68,"unit":26},{"unit":26,"value":27},{"value":407},"var(--gray)",{"value":409,"unit":26},"10",{"value":44},{"value":412},"var(--white)",{"value":414,"unit":26},"720",{},[],[],"hl_main_popup","Popup","https://stcdn.leadconnectorhq.com/funnel/icon/favicon.ico","1mfHxTyV6vSqUhNNI0wo","Portfolio","c111339e-f5ce-47c0-8fa9-290ebd567651",[],["Reactive",426],{"$snuxt-delay-hydration-mode":427,"$snuxt-i18n-meta":428,"$spreviewState":429,"$smetaPixelOptions":534},"manual",{},{"defaultSettings":430,"mobileDevice":50,"funnelId":421,"funnelDomain":54,"stepId":423,"locationId":371,"funnelPageId":369,"locationCode":512,"funnelNextStep":54,"fingerprint":54,"funnelNextPageId":54,"stripePublishableKey":-1,"enablePaymentElement":-1,"merchantLoginId":54,"paypalPublishableKey":54,"merchantAccountId":-1,"stripeAccountId":-1,"isLivePaymentMode":57,"version":513,"funnelSteps":514,"cartItems":518,"funnelName":422,"orderFormVersion":338,"currency":519,"blogSlug":54,"domain":-1,"pageUrl":-1,"pageName":370,"affiliateId":-1,"videoExistsInPage":50,"pageType":520,"contactId":-1,"email":-1,"phone":-1,"categoryId":54,"blogSearchTerm":54,"categoryUrlSlug":54,"authorSlug":54,"tagSlug":54,"authorId":54,"defaultPaymentProvider":54,"productCollections":521,"ecomSelectedCollection":54,"imageOptimizationEnabled":57,"nmiMerchantGatewayId":54,"squareMerchantGatewayId":54,"fontsToLoad":522,"ecomProductId":54,"isGdprCompliant":-1,"isOptimisePageLoad":57,"ecommercePage":346,"isBlogActive":50,"blogData":523,"blogPaths":-1,"blogId":421,"allowedCookies":524,"paymentProviderDetails":-1,"events":525,"searchTerm":54,"countryList":526,"pixelToInit":424,"formAction":54,"ecomProduct":527,"requireCreditCard":57,"haveBlogWidget":50,"isFacebookIAB":50,"userAgent":54,"companyId":528,"customerLoginToken":54,"cookieConsentList":529,"cookieConsentExpiry":530,"mediaFormats":531,"adyenMerchantGatewayId":54,"webinarProperties":533,"webinarSession":533,"userWebinarSession":533},{"typography":431,"background":451,"percentWidth":455,"offsetColor":489,"progressBarSize":502},{"fonts":432,"colors":443},{"headlineFont":433,"contentFont":439},{"id":434,"text":435,"value":436},"headlinefont","Headline Font",{"text":437,"value":438},"Inter","var(--inter)",{"id":440,"text":441,"value":442},"contentfont","Content Font",{"text":437,"value":438},{"textColor":444,"linkColor":447},{"value":445},{"label":40,"value":446},"#000000",{"value":448},{"label":449,"value":450},"var(--blue)","#188bf6",{"bgImage":452,"backgroundColor":454},{"value":453},{"url":54,"options":56},{"value":412},[456,459,462,465,468,471,474,477,480,483,486],{"text":457,"value":458},"0 Percent","progress0",{"text":460,"value":461},"10 Percent","progress10",{"text":463,"value":464},"20 Percent","progress20",{"text":466,"value":467},"30 Percent","progress30",{"text":469,"value":470},"40 Percent","progress40",{"text":472,"value":473},"50 Percent","progress50",{"text":475,"value":476},"60 Percent","progress60",{"text":478,"value":479},"70 Percent","progress70",{"text":481,"value":482},"80 Percent","progress80",{"text":484,"value":485},"90 Percent","progress90",{"text":487,"value":488},"100 Percent","progress100",[490,493,496,499],{"text":491,"value":492},"White","progressbarOffsetWhite",{"text":494,"value":495},"Transparent White","progressbarOffsetTransparentWhite",{"text":497,"value":498},"Black","progressbarOffsetBlack",{"text":500,"value":501},"Transparent Black","progressbarOffsetTransparentBlack",[503,506,509],{"text":504,"value":505},"Small","progressbarSmall",{"text":507,"value":508},"Medium","progressbarMedium",{"text":510,"value":511},"Large","progressbarLarge","PK",4,[515],{"url":516,"value":423,"type":517,"sequence":346,"id":369,"name":370,"split":50},"/home","optin_funnel_page",[],"PKR","website",[],[437],{},[],[],[],{},"5jgSkna71xQHWa0BHIYG",[],["Date","2025-11-08T19:21:24.777Z"],{"formats":532},[],null,{"pixelID":533,"disabled":50,"track":535,"version":536,"isEnabled":57,"pixelLoaded":50,"manualMode":57,"userData":533,"eventsQueue":537},"PageView","2.0",[],["Set"],["ShallowReactive",540],{"pageData":533}]</script>
+<script>window.__NUXT__={};window.__NUXT__.config={public:{baseUrl:"https://apisystem.tech",newBaseURL:"https://backend.leadconnectorhq.com/appengine",serverBaseUrl:"https://apisystem.tech",NODE_ENV:"production",REVIEW_WIDGET_URL:"https://backend.leadconnectorhq.com/appengine/reviews/get_widget/",REST_API_URLS:"https://backend.leadconnectorhq.com",STATS_API_URL:"https://backend.leadconnectorhq.com",OLD_STORAGE_API_URL1_CDN:"https://cdn.msgsndr.com",OLD_STORAGE_API_URL2_CDN:"https://assets.cdn.msgsndr.com",STORAGE_API_URL1_CDN:"https://cdn.filesafe.space",STORAGE_API_URL2_CDN:"https://assets.cdn.filesafe.space",paymentsServiceUrl:"https://backend.leadconnectorhq.com",HLS_URL:"https://content.apisystem.tech",IMAGE_CDN:"https://images.leadconnectorhq.com",IMAGE_CDN_WHITELIST:["assets.cdn.msgsndr.com","cdn.msgsndr.com","cdn.filesafe.space","assets.cdn.filesafe.space","storage.googleapis.com","firebasestorage.googleapis.com"],authorizeAcceptJsUrlTestMode:"https://jstest.authorize.net/v1/Accept.js",authorizeAcceptJsUrlLiveMode:"https://js.authorize.net/v1/Accept.js",nmiPaymentProviderScriptUrl:"https://secure.safewebservices.com/token/Collect.js",FORMS_SERVICE_URL:"https://backend.leadconnectorhq.com",SURVEYS_SERVICE_URL:"https://backend.leadconnectorhq.com",QR_CODE_SERVICE_URL:"https://backend.leadconnectorhq.com",GOOGLE_API_SERVICE_URL:"https://services.leadconnectorhq.com/common-google",ECOMMERCE_SERVICE_URL:"https://backend.leadconnectorhq.com/ecommerce",HL_HOMEPAGE_STEPID:"6dcfb06b-9734-44bd-bbcc-8bd4b7fec976",STRIPE_BNPL_CONFIGURATION_TEST:"pmc_1OaAR1FpU9DlKp7RH0HHU4xH",STRIPE_BNPL_CONFIGURATION_LIVE:"pmc_1OlnyOFpU9DlKp7R4tTHuihw",STRIPE_PMC_KEY_TEST:"pmc_1Ps2bTFpU9DlKp7RmgTzmJUL",STRIPE_PMC_KEY_LIVE:"pmc_1PzYYpFpU9DlKp7RcgxVmcvS",STRIPE_DEFAULT_CONFIGURATION_TEST:"pmc_1M95aRFpU9DlKp7ReIqqY0PP",STRIPE_DEFAULT_CONFIGURATION_LIVE:"pmc_1NYilsFpU9DlKp7RkMiUNrKE",STRIPE_DEFAULT_CONFIGURATION_TEST_SURVEY:"pmc_1QrvB7FpU9DlKp7RcL9L2idV",STRIPE_DEFAULT_CONFIGURATION_LIVE_SURVEY:"pmc_1Qwds7FpU9DlKp7RMCBlclQ0",STRIPE_DEFAULT_CONFIGURATION_TEST_FORM:"pmc_1Qodu1FpU9DlKp7RoWHB8Txx",STRIPE_DEFAULT_CONFIGURATION_LIVE_FORM:"pmc_1QwcV0FpU9DlKp7RORUHPK8B",STRIPE_CARD_ONLY_TEST_PMC:"pmc_1PVvmcFpU9DlKp7RFsjX5G7G",STRIPE_CARD_ONLY_LIVE_PMC:"pmc_1PVvogFpU9DlKp7Rj8F0ITLV",ENTERPRISE_RECAPTCHA_SITE_KEY:"6LeDBFwpAAAAAJe8ux9-imrqZ2ueRsEtdiWoDDpX",STRIPE_ONE_STEP_PMC_ID_TEST:"pmc_1QodqYFpU9DlKp7R8EIapiwE",STRIPE_TWO_STEP_PMC_ID_TEST:"pmc_1QodsEFpU9DlKp7RHRyay2KC",STRIPE_ONE_STEP_PMC_ID_LIVE:"pmc_1QwcLrFpU9DlKp7Rl9zb07x1",STRIPE_TWO_STEP_PMC_ID_LIVE:"pmc_1QwcP4FpU9DlKp7R4L0ytWkJ",RECAPTCHA_SITE_KEY:"6LfcbMseAAAAAI-EJoB-lUh7_TJaYloLbcbmnhEO",i18n:{baseUrl:"",defaultLocale:"en",defaultDirection:"ltr",strategy:"no_prefix",lazy:true,rootRedirect:"",routesNameSeparator:"___",defaultLocaleRouteNameSuffix:"default",skipSettingLocaleOnNavigate:false,differentDomains:false,trailingSlash:false,locales:[{code:"da",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/da.json"]},{code:"de",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/de.json"]},{code:"en",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/en_US.json"]},{code:"es",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/es.json"]},{code:"fi",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/fi.json"]},{code:"fr-ca",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/fr_CA.json"]},{code:"fr",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/fr.json"]},{code:"hu",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/hu.json"]},{code:"it",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/it.json"]},{code:"nl",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/nl.json"]},{code:"no",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/no.json"]},{code:"pl",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/pl.json"]},{code:"pt-br",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/pt_BR.json"]},{code:"pt",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/pt.json"]},{code:"sv",files:["/tmp/workspace/production/leadgen/common/builder-preview/locales/sv.json"]}],detectBrowserLanguage:{alwaysRedirect:false,cookieCrossOrigin:false,cookieDomain:"",cookieKey:"i18n_redirected",cookieSecure:false,fallbackLocale:"",redirectOn:"root",useCookie:false},experimental:{localeDetector:"",switchLocalePathLinkSSR:false,autoImportTranslationFunctions:false,typedPages:true,typedOptionsAndMessages:false,generatedLocaleFilePathFormat:"absolute"},multiDomainLocales:false}},app:{baseURL:"/",buildId:"5bab562c-e8d0-4829-9d12-5b397c16b303",buildAssetsDir:"/_preview/",cdnURL:"https://stcdn.leadconnectorhq.com/"}}</script></body></html>
